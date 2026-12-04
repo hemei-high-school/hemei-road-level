@@ -1,0 +1,70 @@
+{
+  "source": "https://urbangis.chcg.gov.tw/urbanfiles/Plans/Final/PF000002000619.pdf",
+  "items": [
+    {
+      "code": "綠園道5-15M",
+      "width_m": 15,
+      "length_m": 67,
+      "fromTo": "自115號道路至綠園道8",
+      "location": "和仁國小東側細17範圍北端，仁愛路南方；從區內南北向細10M-1（推定為115號道路）向東接東側南北向綠園道8。OSM 對應惠來路南側單向車道。",
+      "evidence": [
+        {"source": "主要計畫", "page": 28, "quote": "綠園道 5-15M　自 115 號道路至綠園道 8　15　67　原細 17 劃設"},
+        {"source": "細17細部計畫 https://urbangis.chcg.gov.tw/urbanfiles/Plans/Final/PF000002000082.pdf", "page": 38, "quote": "計畫區內劃設東西向 15M 綠園道用地四處……及南北向 10M 綠園道用地一處"}
+      ],
+      "osm": [{"way": 717475012, "from": [24.1036932, 120.4968670], "to": [24.1037126, 120.4976045]}],
+      "estimated_polyline": null,
+      "osm_length_m": 74.9,
+      "confidence": "likely",
+      "notes": "細17 PDF 第40頁圖5-2、第43頁圖5-3顯示北側東西向支線；圖未直接標5號，依起迄和67公尺長度配對。OSM 比計畫長7.9公尺（+11.8%）；惠來路為雙單向線，此處只量南側代表線，不合計兩條車道。115＝細10M-1為圖面推論，尚無明文對照。"
+    },
+    {
+      "code": "綠園道6-15M",
+      "width_m": 15,
+      "length_m": 132,
+      "fromTo": "自16號道路至綠園道8",
+      "location": "和仁國小東側、公(兒)28北緣一帶，由愛華路（16號道路）向東經公園用地、穿過區內細10M-1，再接綠園道8。OSM 對應惠來一路北側單向車道。",
+      "evidence": [
+        {"source": "主要計畫", "page": 28, "quote": "綠園道 6-15M　自 16 號道路至綠園道 8　15　132　原細 17 劃設"},
+        {"source": "細17細部計畫 https://urbangis.chcg.gov.tw/urbanfiles/Plans/Final/PF000002000082.pdf", "page": 33, "quote": "本區位於和美都市計畫區南側、和仁國小東側，臨仁愛路與愛華路處"},
+        {"source": "細17細部計畫 https://urbangis.chcg.gov.tw/urbanfiles/Plans/Final/PF000002000082.pdf", "page": 38, "quote": "計畫區西側臨愛華路處劃設鄰里公園兼兒童遊樂場用地一處"}
+      ],
+      "osm": [{"way": 717475010, "from": [24.1033580, 120.4962099], "to": [24.1032917, 120.4976770]}],
+      "estimated_polyline": null,
+      "osm_length_m": 150.0,
+      "confidence": "likely",
+      "notes": "細17 PDF 第40頁圖5-2顯示中段東西向綠園道從愛華路經公(兒)用地接東側南北向綠園道。OSM 比計畫長18.0公尺（+13.6%），差距可能與圖重製、道路中心線及公園段的計量方式有關，未查到樁距。惠來一路有兩條單向 OSM way；只量北側代表線。"
+    },
+    {
+      "code": "綠園道7-15M",
+      "width_m": 15,
+      "length_m": 107,
+      "fromTo": "自115號道路至綠園道8",
+      "location": "和仁國小東側細17範圍南段，從區內南北向細10M-1（推定為115號道路）向東接綠園道8，位於公(兒)28東南方。OSM 對應惠來二路北側單向車道。",
+      "evidence": [
+        {"source": "主要計畫", "page": 28, "quote": "綠園道 7-15M　自 115 號道路至綠園道 8　15　107　原細 17 劃設"},
+        {"source": "細17細部計畫 https://urbangis.chcg.gov.tw/urbanfiles/Plans/Final/PF000002000082.pdf", "page": 41, "quote": "南側劃設 8 米細部計畫道路（細 8M-1、細 8M-2），作為本區次要道路"}
+      ],
+      "osm": [{"way": 717475007, "from": [24.1026920, 120.4966179], "to": [24.1027468, 120.4977347]}],
+      "estimated_polyline": null,
+      "osm_length_m": 115.2,
+      "confidence": "likely",
+      "notes": "細17 PDF 第40頁圖5-2、第43頁圖5-3顯示南側東西向綠園道；依起迄和107公尺長度配對，圖未直接標7號。OSM 比計畫長8.2公尺（+7.7%）。惠來二路有兩條單向 OSM way；只量北側代表線。115＝細10M-1為推論。"
+    },
+    {
+      "code": "綠園道8-10M",
+      "width_m": 10,
+      "length_m": 168,
+      "fromTo": "自住宅區至116號道路",
+      "location": "和仁國小東側細17範圍的東緣，呈南北向，串接北、中、南三條東西向綠園道，南端接細8M-1（推定為116號道路）。OSM 為無路名的 residential way。",
+      "evidence": [
+        {"source": "主要計畫", "page": 28, "quote": "綠園道 8-10M　自住宅區至 116 號道路　10　168　原細 17 劃設"},
+        {"source": "細17細部計畫 https://urbangis.chcg.gov.tw/urbanfiles/Plans/Final/PF000002000082.pdf", "page": 38, "quote": "及南北向 10M 綠園道用地一處（車道-綠化-車道之寬度為 3.5M-3M-3.5M）"}
+      ],
+      "osm": [{"way": 717475009, "from": [24.1037126, 120.4976045], "to": [24.1022917, 120.4977797]}],
+      "estimated_polyline": null,
+      "osm_length_m": 159.1,
+      "confidence": "likely",
+      "notes": "細17 PDF 第40頁圖5-2、第43頁圖5-3顯示東緣南北向綠園道，南端接細8M-1。OSM 比計畫短8.9公尺（-5.3%）。116＝細8M-1為圖面推論，尚無明文對照。OSM way 的南端銜接未命名的 717475006。"
+    }
+  ]
+}

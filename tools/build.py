@@ -49,7 +49,7 @@ for w in osm['elements']:
     ids = [nid(p) for p in w['geometry']]
     ids = [x for i, x in enumerate(ids) if i == 0 or x != ids[i - 1]]
     if len(ids) < 2: continue
-    ways.append({'name': nm, 'base': base(nm), 'ref': t.get('ref', ''), 'osmhw': h, 'ids': ids})
+    ways.append({'name': nm, 'base': base(nm), 'ref': t.get('ref', ''), 'osmhw': h, 'ids': ids, 'id': w['id']})
 
 # 每一條邊 (way index, k) 代表 ids[k]→ids[k+1]
 edge_hw = {}   # (wi,k) -> (class, number, conf, why)
@@ -267,6 +267,20 @@ for wi, w in enumerate(ways):
             roles = multi.get(w['name']) or multi.get(w['base'])
             edge_pl[(wi, k)] = (roles[0][0], '、'.join(c for _, c in roles), 'likely', '研究')
         else: edge_pl[(wi, k)] = ('計畫道路表未列', None, 'verified', '未列')
+# 綠園道 5～8：OSM 路名是惠來路／惠來一路／惠來二路與一條無名路，計畫書沒寫路名。
+# 位置由 Codex 依原細17細部計畫書圖面與長度推定（tools/data/greenway_5_8.json、tools/codex/greenway_report.md），信心 likely。
+# 5、6、7 在 OSM 是兩條平行單向線，報告只列一條代表線，另一條補在這裡。
+GW_TWIN = {717475012: 717475013, 717475010: 717475011, 717475007: 717475008}
+gw_way = {}
+for it in json.load(open(os.path.join(D, 'greenway_5_8.json')))['items']:
+    for o in it['osm']:
+        for wid in (o['way'], GW_TWIN.get(o['way'])):
+            if wid: gw_way[wid] = it['code']
+for wi, w in enumerate(ways):
+    if w['id'] in gw_way:
+        for k in range(len(w['ids']) - 1): edge_pl[(wi, k)] = ('層級未載明', gw_way[w['id']], 'likely', '綠園道5-8')
+report.append(f'綠園道5～8 對到 OSM way {len(gw_way)} 條')
+
 for names, segs in PL_SPLITS:
     # 道周路—道周路 是同一條路的兩個交點，需特別處理：A、B 用同一組節點但起迄不同
     apply_split(edge_pl, names, segs, '都計｜' + names[0])
@@ -325,7 +339,7 @@ print('\n'.join(report))
 print('公路法（公里）', {k: round(v / 1000, 1) for k, v in cnt_h.items()})
 print('都市計畫（公里）', {k: round(v / 1000, 1) for k, v in cnt_p.items()})
 osm_names = {w['name'] for w in ways} | {w['base'] for w in ways}
-miss = [r['name'] for r in rid['roads'] if r['name'] in PL_WHOLE and r['name'] not in osm_names]
+miss = [r['name'] for r in rid['roads'] if r['name'] in PL_WHOLE and r['name'] not in osm_names and not any(c in set(gw_way.values()) for c in r['aliases'])]
 print('道路表有、OSM 沒有這個路名（地圖上無法上色）：', '、'.join(miss))
 gw = defaultdict(float)
 for (wi, k), v in edge_pl.items():
