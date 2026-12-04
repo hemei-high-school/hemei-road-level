@@ -1,0 +1,662 @@
+[
+ {
+  "way": 127470690,
+  "name": "七寮路",
+  "kind": "named",
+  "osm_highway": "unclassified",
+  "len_m": 286,
+  "mid": [
+   24.10555,
+   120.50172
+  ]
+ },
+ {
+  "way": 717475000,
+  "name": "七寮路",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 103,
+  "mid": [
+   24.105354,
+   120.495786
+  ]
+ },
+ {
+  "way": 717475001,
+  "name": "七寮路",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 99,
+  "mid": [
+   24.105454,
+   120.496706
+  ]
+ },
+ {
+  "way": 979647499,
+  "name": "七寮路",
+  "kind": "named",
+  "osm_highway": "unclassified",
+  "len_m": 88,
+  "mid": [
+   24.106124,
+   120.494174
+  ]
+ },
+ {
+  "way": 717475002,
+  "name": "七寮路",
+  "kind": "named",
+  "osm_highway": "service",
+  "len_m": 49,
+  "mid": [
+   24.105685,
+   120.497507
+  ]
+ },
+ {
+  "way": 817849304,
+  "name": "仁中街",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 103,
+  "mid": [
+   24.109716,
+   120.499052
+  ]
+ },
+ {
+  "way": 260451469,
+  "name": "仁和路",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 160,
+  "mid": [
+   24.107616,
+   120.494182
+  ]
+ },
+ {
+  "way": 448505434,
+  "name": "仁里路",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 245,
+  "mid": [
+   24.10361,
+   120.500499
+  ]
+ },
+ {
+  "way": 273443737,
+  "name": "和健一街",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 122,
+  "mid": [
+   24.105649,
+   120.492273
+  ]
+ },
+ {
+  "way": 761399900,
+  "name": "和健二街",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 139,
+  "mid": [
+   24.107015,
+   120.492032
+  ]
+ },
+ {
+  "way": 260451470,
+  "name": "和健路",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 401,
+  "mid": [
+   24.10552,
+   120.492797
+  ]
+ },
+ {
+  "way": 238543712,
+  "name": "和善東路",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 150,
+  "mid": [
+   24.108875,
+   120.49309
+  ]
+ },
+ {
+  "way": 874481977,
+  "name": "和安街",
+  "kind": "named",
+  "osm_highway": "unclassified",
+  "len_m": 139,
+  "mid": [
+   24.114388,
+   120.496353
+  ]
+ },
+ {
+  "way": 273443735,
+  "name": "和愛街",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 156,
+  "mid": [
+   24.105991,
+   120.493065
+  ]
+ },
+ {
+  "way": 273443736,
+  "name": "和旺街",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 148,
+  "mid": [
+   24.106386,
+   120.493321
+  ]
+ },
+ {
+  "way": 127214698,
+  "name": "和潭路",
+  "kind": "named",
+  "osm_highway": "unclassified",
+  "len_m": 353,
+  "mid": [
+   24.120564,
+   120.499593
+  ]
+ },
+ {
+  "way": 260449866,
+  "name": "和潭路",
+  "kind": "named",
+  "osm_highway": "service",
+  "len_m": 302,
+  "mid": [
+   24.116737,
+   120.498203
+  ]
+ },
+ {
+  "way": 260440392,
+  "name": "和潭路",
+  "kind": "named",
+  "osm_highway": "unclassified",
+  "len_m": 99,
+  "mid": [
+   24.117501,
+   120.498706
+  ]
+ },
+ {
+  "way": 127470657,
+  "name": "大佃路",
+  "kind": "named",
+  "osm_highway": "tertiary",
+  "len_m": 427,
+  "mid": [
+   24.106525,
+   120.501366
+  ]
+ },
+ {
+  "way": 979647469,
+  "name": "孝基路",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 77,
+  "mid": [
+   24.111877,
+   120.501593
+  ]
+ },
+ {
+  "way": 127304825,
+  "name": "孝思路",
+  "kind": "named",
+  "osm_highway": "unclassified",
+  "len_m": 107,
+  "mid": [
+   24.115329,
+   120.500923
+  ]
+ },
+ {
+  "way": 761375286,
+  "name": "孝悌路",
+  "kind": "named",
+  "osm_highway": "unclassified",
+  "len_m": 151,
+  "mid": [
+   24.110477,
+   120.503468
+  ]
+ },
+ {
+  "way": 761375287,
+  "name": "孝悌路",
+  "kind": "named",
+  "osm_highway": "unclassified",
+  "len_m": 47,
+  "mid": [
+   24.110409,
+   120.502829
+  ]
+ },
+ {
+  "way": 761375301,
+  "name": "孝昌路",
+  "kind": "named",
+  "osm_highway": "unclassified",
+  "len_m": 80,
+  "mid": [
+   24.114626,
+   120.500889
+  ]
+ },
+ {
+  "way": 127304766,
+  "name": "孝昌路",
+  "kind": "named",
+  "osm_highway": "unclassified",
+  "len_m": 41,
+  "mid": [
+   24.114626,
+   120.500889
+  ]
+ },
+ {
+  "way": 127214767,
+  "name": "孝義路",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 53,
+  "mid": [
+   24.113622,
+   120.510272
+  ]
+ },
+ {
+  "way": 127304725,
+  "name": "平等路",
+  "kind": "named",
+  "osm_highway": "unclassified",
+  "len_m": 274,
+  "mid": [
+   24.114799,
+   120.493546
+  ]
+ },
+ {
+  "way": 264569930,
+  "name": "德園街",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 81,
+  "mid": [
+   24.116014,
+   120.499422
+  ]
+ },
+ {
+  "way": 761375288,
+  "name": "忠仁街",
+  "kind": "named",
+  "osm_highway": "unclassified",
+  "len_m": 232,
+  "mid": [
+   24.109459,
+   120.504427
+  ]
+ },
+ {
+  "way": 761375289,
+  "name": "忠愛街",
+  "kind": "named",
+  "osm_highway": "unclassified",
+  "len_m": 188,
+  "mid": [
+   24.10862,
+   120.506126
+  ]
+ },
+ {
+  "way": 761375305,
+  "name": "惠中街",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 57,
+  "mid": [
+   24.118904,
+   120.498158
+  ]
+ },
+ {
+  "way": 717475004,
+  "name": "惠來五街",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 261,
+  "mid": [
+   24.1043,
+   120.497042
+  ]
+ },
+ {
+  "way": 264569931,
+  "name": "惠安街",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 57,
+  "mid": [
+   24.115825,
+   120.499944
+  ]
+ },
+ {
+  "way": 264569937,
+  "name": "惠文街",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 171,
+  "mid": [
+   24.117974,
+   120.497638
+  ]
+ },
+ {
+  "way": 264569938,
+  "name": "惠民街",
+  "kind": "named",
+  "osm_highway": "residential",
+  "len_m": 163,
+  "mid": [
+   24.117695,
+   120.498275
+  ]
+ },
+ {
+  "way": 274483451,
+  "name": "東光路",
+  "kind": "named",
+  "osm_highway": "service",
+  "len_m": 238,
+  "mid": [
+   24.108739,
+   120.506299
+  ]
+ },
+ {
+  "way": 260311688,
+  "name": "鹿和路六段",
+  "kind": "named",
+  "osm_highway": "tertiary",
+  "len_m": 442,
+  "mid": [
+   24.112057,
+   120.496991
+  ]
+ },
+ {
+  "way": 127470669,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "unclassified",
+  "len_m": 233,
+  "mid": [
+   24.104453,
+   120.502165
+  ]
+ },
+ {
+  "way": 717475006,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "residential",
+  "len_m": 184,
+  "mid": [
+   24.101845,
+   120.496039
+  ]
+ },
+ {
+  "way": 979647482,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "residential",
+  "len_m": 163,
+  "mid": [
+   24.117365,
+   120.497489
+  ]
+ },
+ {
+  "way": 360840927,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "living_street",
+  "len_m": 157,
+  "mid": [
+   24.112513,
+   120.497179
+  ]
+ },
+ {
+  "way": 958552460,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "residential",
+  "len_m": 151,
+  "mid": [
+   24.113468,
+   120.49897
+  ]
+ },
+ {
+  "way": 717475005,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "residential",
+  "len_m": 144,
+  "mid": [
+   24.102692,
+   120.496618
+  ]
+ },
+ {
+  "way": 958552461,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "residential",
+  "len_m": 133,
+  "mid": [
+   24.11295,
+   120.501434
+  ]
+ },
+ {
+  "way": 360840925,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "living_street",
+  "len_m": 120,
+  "mid": [
+   24.113361,
+   120.496647
+  ]
+ },
+ {
+  "way": 1194666590,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "residential",
+  "len_m": 108,
+  "mid": [
+   24.113398,
+   120.497486
+  ]
+ },
+ {
+  "way": 958552463,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "residential",
+  "len_m": 104,
+  "mid": [
+   24.114535,
+   120.500711
+  ]
+ },
+ {
+  "way": 445941165,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "unclassified",
+  "len_m": 89,
+  "mid": [
+   24.113465,
+   120.503912
+  ]
+ },
+ {
+  "way": 403642441,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "residential",
+  "len_m": 87,
+  "mid": [
+   24.1043,
+   120.497042
+  ]
+ },
+ {
+  "way": 1417999965,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "unclassified",
+  "len_m": 84,
+  "mid": [
+   24.114244,
+   120.499883
+  ]
+ },
+ {
+  "way": 264569940,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "residential",
+  "len_m": 73,
+  "mid": [
+   24.119269,
+   120.497269
+  ]
+ },
+ {
+  "way": 1417999741,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "unclassified",
+  "len_m": 73,
+  "mid": [
+   24.114887,
+   120.501197
+  ]
+ },
+ {
+  "way": 1417999817,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "unclassified",
+  "len_m": 60,
+  "mid": [
+   24.113074,
+   120.500451
+  ]
+ },
+ {
+  "way": 263221634,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "residential",
+  "len_m": 56,
+  "mid": [
+   24.102325,
+   120.4924
+  ]
+ },
+ {
+  "way": 260412033,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "secondary_link",
+  "len_m": 54,
+  "mid": [
+   24.108273,
+   120.49464
+  ]
+ },
+ {
+  "way": 1417999816,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "unclassified",
+  "len_m": 52,
+  "mid": [
+   24.113427,
+   120.500353
+  ]
+ },
+ {
+  "way": 52073334,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "secondary_link",
+  "len_m": 50,
+  "mid": [
+   24.108714,
+   120.494555
+  ]
+ },
+ {
+  "way": 1418000209,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "unclassified",
+  "len_m": 50,
+  "mid": [
+   24.115806,
+   120.497952
+  ]
+ },
+ {
+  "way": 1417999979,
+  "name": "",
+  "kind": "unnamed",
+  "osm_highway": "unclassified",
+  "len_m": 48,
+  "mid": [
+   24.11388,
+   120.500587
+  ]
+ },
+ {
+  "way": 654678722,
+  "name": "無名",
+  "kind": "unnamed",
+  "osm_highway": "unclassified",
+  "len_m": 102,
+  "mid": [
+   24.11105,
+   120.497061
+  ]
+ }
+]

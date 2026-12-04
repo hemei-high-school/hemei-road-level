@@ -20,19 +20,23 @@ const SCHEMES = {
   },
   pl: {
     name: '都市計畫法', title: '依和美主要計畫道路層級',
-    hint: '依《變更和美主要計畫（第四次通盤檢討）》道路編號表。計畫書只列聯外、主要，其餘合稱「次要及出入道路」，這裡照原文不拆。綠園道是一種用地，不是層級：道周路、鹿和路既是綠園道也是聯外道路，所以畫成層級線外側的綠框。黑色虛線框是都市計畫區（由國土測繪中心圖資反推的近似界線）；框外不標。',
+    hint: '依《變更和美主要計畫（第四次通盤檢討）》道路編號表。計畫書只列聯外、主要，其餘合稱「次要及出入道路」，這裡照原文不拆。主要計畫表沒有的路，另查各細部計畫書，查得到的標「細部計畫道路」。綠園道是一種用地，不是層級：道周路、鹿和路既是綠園道也是聯外道路，所以畫成層級線外側的綠框。黑色虛線框是都市計畫區（由國土測繪中心圖資反推的近似界線）；框外不標。',
     cats: [
       {label: '聯外道路', ds: '通往鄰近鄉鎮的幹道', color: '#c0392b', w: 6.5},
       {label: '主要道路', ds: '計畫區內的骨幹道路', color: '#e08e0b', w: 5},
       {label: '次要及出入道路', ds: '計畫書合併列出', color: '#1d6fb8', w: 3.5},
-      {label: '層級未載明', ds: '綠園道 4–8，計畫書沒寫層級', color: '#7a3fc2', w: 4},
-      {label: '道路表未列', ds: '計畫區內、沒有計畫編號的路', color: '#7b8389', w: 1.6, faint: true},
+      {label: '層級未載明', ds: '綠園道 4–8，計畫書沒寫層級', color: '#7a3fc2', w: 4, ord: 4},
+      {label: '道路表未列', ds: '計畫區內，主要計畫與已查的細部計畫都沒有編號', color: '#7b8389', w: 1.6, faint: true, ord: 6},
       {label: '計畫區外', hidden: true},
       // 綠園道是「用地」不是層級：道周路、鹿和路既是綠園道也是聯外道路，所以畫成疊在層級線外側的綠框
-      {label: '綠園道用地', ds: '綠框，疊在層級顏色外側', color: '#2e8b57', w: 6, casing: true},
+      {label: '綠園道用地', ds: '綠框，疊在層級顏色外側', color: '#2e8b57', w: 6, casing: true, ord: 7},
+      // 以下兩類後加；索引不能插隊（存檔的畫線用索引記類別），圖例順序改用 ord
+      {label: '細部計畫道路', ds: '細部計畫劃設，不在主要計畫道路表', color: '#0a9aa0', w: 2.6, ord: 3},
+      {label: '廣場用地', ds: '鹿和路市區段：道路用地變更為廣場（廣3）', color: '#d63391', w: 4, ord: 5},
     ],
   },
 };
+const catIdx = sch => sch.cats.map((c, i) => i).sort((a, b) => (sch.cats[a].ord ?? a) - (sch.cats[b].ord ?? b));
 const PALETTE = ['#d62839', '#e88300', '#f2c200', '#169a4a', '#0a9aa0', '#1f6fd1', '#7a3fc2', '#d63391', '#8b5a2b', '#3b3f44'];
 const CONF = ['已查證', '推定', '研究未列入公路路線，推論為非公路', '依 OpenStreetMap 標註', ''];
 
@@ -248,7 +252,7 @@ function legendItems(forMap) {
   // 地圖上的圖例：開著自動上色就列整套分類，再加上畫線用到、但不在這套裡的類別
   const items = [], seen = new Set();
   if (S.preset && S.scheme !== 'cu') {
-    SCHEMES[S.scheme].cats.forEach((c, i) => { if (!c.hidden) { items.push({label: c.label, color: c.color, w: c.faint ? 2 : 5, casing: c.casing}); seen.add(S.scheme + ':' + i); } });
+    catIdx(SCHEMES[S.scheme]).forEach(i => { const c = SCHEMES[S.scheme].cats[i]; if (!c.hidden) { items.push({label: c.label, color: c.color, w: c.faint ? 2 : 5, casing: c.casing}); seen.add(S.scheme + ':' + i); } });
     items.push({label: '虛線：推定、待現場確認', color: '#5f6864', w: 3, dash: true});
     if (S.scheme === 'pl') items.push({label: '都市計畫區界（近似）', color: '#1f2523', w: 2, dash: true});
   }
@@ -270,7 +274,7 @@ function renderLegend() {
   const box = $('legend'); box.innerHTML = '';
   $('addCat').hidden = S.scheme !== 'cu';
   if (S.scheme !== 'cu') {
-    SCHEMES[S.scheme].cats.forEach((c, i) => { if (c.hidden) return;
+    catIdx(SCHEMES[S.scheme]).forEach(i => { const c = SCHEMES[S.scheme].cats[i]; if (c.hidden) return;
       const key = S.scheme + ':' + i, n = countLines(key);
       const b = document.createElement('button'); b.type = 'button'; b.className = 'cat' + (S.pen[S.scheme] === key ? ' on' : '');
       b.innerHTML = `${sw(c.color, c.faint ? 3 : 6, false, c.casing)}<span class="nm">${c.label}<span class="ds">${c.ds}</span></span><span class="n">${n ? n + ' 條' : ''}</span>`;

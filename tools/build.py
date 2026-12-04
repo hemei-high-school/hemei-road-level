@@ -25,7 +25,8 @@ bnd = json.load(open(os.path.join(D, 'plan_boundary.json')))
 
 # ---------- 類別 ----------
 HW = ['國道', '省道', '縣道', '鄉道', '非公路']
-PL = ['聯外道路', '主要道路', '次要及出入道路', '層級未載明', '計畫道路表未列', '計畫區外']
+# 順序即前端 cats 索引（學生存在 localStorage 的畫線用索引記類別），新類別只能往後加
+PL = ['聯外道路', '主要道路', '次要及出入道路', '層級未載明', '計畫道路表未列', '計畫區外', '細部計畫道路', '廣場用地']
 # 綠園道是「用地」不是層級：道周路既是綠園道1、也是聯外道路。另以旗標 G 標記，畫面上畫成綠色外框。
 HWI = {k: i for i, k in enumerate(HW)}
 PLI = {k: i for i, k in enumerate(PL)}
@@ -245,7 +246,6 @@ for r in rid['roads']:
         PL_WHOLE[r['name']] = (roles[0][0], codes, 'verified')
     else:
         multi[r['name']] = roles
-# 計畫書寫 彰和路三段 是 12-14M；鹿和路六段市區段在道路表找不到編號
 def P(c, code, conf='verified'): return (c, code, conf)
 PL_SPLITS = [
     (['和線路'], [(FIVE, ['道周路'], P('主要道路', '22-10M')), (None, None, P('聯外道路', '11-16M'))]),
@@ -254,7 +254,8 @@ PL_SPLITS = [
     (['彰美路六段', '彰美路五段', '彰美路四段', '彰美路三段'], [
         (['道周路@彰美路六段'], ['道周路@彰美路五段'], P('主要道路', '6-16M／7-14M', 'likely')),
         (None, None, P('聯外道路', '綠園道1-25M', 'likely'))]),
-    (['鹿和路六段', '鹿和路五段'], [(['中正路'], ['道周路'], P('計畫道路表未列', None)),
+    # 市區段在第四次通檢由道路用地變更為廣場用地（廣3），所以道路表沒有編號（tools/codex/unlisted_report.md 第1項）
+    (['鹿和路六段', '鹿和路五段'], [(['中正路'], ['道周路'], P('廣場用地', '廣3')),
                              (None, None, P('聯外道路', '綠園道2-25M／綠園道3-25M'))]),
 ]
 split_pl_names = {n for names, _ in PL_SPLITS for n in names}
@@ -284,6 +285,43 @@ report.append(f'綠園道5～8 對到 OSM way {len(gw_way)} 條')
 for names, segs in PL_SPLITS:
     # 道周路—道周路 是同一條路的兩個交點，需特別處理：A、B 用同一組節點但起迄不同
     apply_split(edge_pl, names, segs, '都計｜' + names[0])
+# 道路表未列的路：Codex 查主要計畫、重製計畫圖與各細部計畫書的結果（tools/data/unlisted_resolved.json、
+# tools/codex/unlisted_report.md）。只採有對應的；查不到的（unknown）維持「計畫道路表未列」。
+# 鹿和路六段市區段（廣3）已在上面 PL_SPLITS 處理。
+res = json.load(open(os.path.join(D, 'unlisted_resolved.json')))
+way_wi = defaultdict(list)
+for wi, w in enumerate(ways): way_wi[w['id']].append(wi)
+def near_idx(w, pt):
+    return min(range(len(w['ids'])), key=lambda i: (NL[w['ids'][i]][0] - pt[0]) ** 2 + (NL[w['ids'][i]][1] - pt[1]) ** 2)
+def set_way(wid, val, frm=None, to=None):
+    n = 0
+    for wi in way_wi.get(wid, []):
+        w = ways[wi]; a, b = 0, len(w['ids']) - 1
+        if frm and to: a, b = sorted((near_idx(w, frm), near_idx(w, to)))
+        for k in range(a, b):
+            edge_pl[(wi, k)] = val; n += 1
+    return n
+def resolved_val(role, code, plan_name, conf):
+    if role == '細部計畫道路':
+        return ('細部計畫道路', plan_name.split('（')[0] + ' ' + code, conf, 'Codex查核')
+    return (role, code, conf, 'Codex查核')
+res_n = 0
+resolved_names = set()
+for it in res['items']:
+    if it['category'] not in ('main_plan', 'detail_plan') or not it['role']: continue
+    if it['plan_code'] in ('56-10M', '66-10M', '26-10M'): continue  # 由 missing_in_osm 處理（含分段）
+    for seg in it.get('segments') or [None]:
+        val = resolved_val(it['role'], seg['plan_code'] if seg else it['plan_code'], it['plan_name'], it['confidence'])
+        for wid in (seg['way'] if seg else it['way']):
+            res_n += set_way(wid, val, seg and seg['from'], seg and seg['to'])
+for m in res['missing_in_osm']:
+    if not m['way']: continue
+    resolved_names.add(m['plan_name'])
+    for seg in m.get('segments') or [{'way': m['way'], 'from': m['from'], 'to': m['to']}]:
+        for wid in seg['way']:
+            res_n += set_way(wid, (m['role'], m['plan_code'] + '（計畫書路名：' + m['plan_name'] + '）', m['confidence'], 'Codex查核'), seg['from'], seg['to'])
+report.append(f'道路表未列查核結果套用 {res_n} 小段')
+
 # 計畫區外
 outside_n = 0
 for (wi, k), v in list(edge_pl.items()):
@@ -339,7 +377,7 @@ print('\n'.join(report))
 print('公路法（公里）', {k: round(v / 1000, 1) for k, v in cnt_h.items()})
 print('都市計畫（公里）', {k: round(v / 1000, 1) for k, v in cnt_p.items()})
 osm_names = {w['name'] for w in ways} | {w['base'] for w in ways}
-miss = [r['name'] for r in rid['roads'] if r['name'] in PL_WHOLE and r['name'] not in osm_names and not any(c in set(gw_way.values()) for c in r['aliases'])]
+miss = [r['name'] for r in rid['roads'] if r['name'] in PL_WHOLE and r['name'] not in osm_names and r['name'] not in resolved_names and not any(c in set(gw_way.values()) for c in r['aliases'])]
 print('道路表有、OSM 沒有這個路名（地圖上無法上色）：', '、'.join(miss))
 gw = defaultdict(float)
 for (wi, k), v in edge_pl.items():

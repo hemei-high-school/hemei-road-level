@@ -1,0 +1,3046 @@
+{
+  "sources": [
+    {
+      "title": "變更和美主要計畫（第四次通盤檢討）（變更內容明細表新編號第3案、第4案）書（114年3月）",
+      "url": "https://urbangis.chcg.gov.tw/urbanfiles/Plans/Final/PF000002000619.pdf",
+      "id": "PF000002000619"
+    },
+    {
+      "id": "PF000003000752",
+      "title": "變更和美主要計畫（都市計畫圖重製專案通盤檢討）核定計畫圖（111年11月，單頁）",
+      "url": "https://urbangis.chcg.gov.tw/urbanfiles/Plans/Final/PF000003000752.pdf"
+    },
+    {
+      "id": "PF000002000586",
+      "title": "變更和美主要計畫（都市計畫圖重製專案通盤檢討）書（111年11月）",
+      "url": "https://urbangis.chcg.gov.tw/urbanfiles/Plans/Final/PF000002000586.pdf"
+    },
+    {
+      "id": "PF000002000082",
+      "title": "擬定和美都市計畫（原公七、廣(停)六、92-10M、93-10M計畫道路、住宅區【附一】變更為住宅區【附(一)】）細部計畫（原細17）",
+      "url": "https://urbangis.chcg.gov.tw/urbanfiles/Plans/Final/PF000002000082.pdf"
+    },
+    {
+      "id": "PF000002000081",
+      "title": "擬定和美都市計畫（原公(兒)六、94-8M計畫道路、住宅區【附一】變更為住宅區【附(一)】）細部計畫（原細16）",
+      "url": "https://urbangis.chcg.gov.tw/urbanfiles/Plans/Final/PF000002000081.pdf"
+    },
+    {
+      "id": "PF000002000078",
+      "title": "擬定和美都市計畫（原公兒二、住宅區【附一】變更為住宅區【附(一)】）細部計畫（原細15）",
+      "url": "https://urbangis.chcg.gov.tw/urbanfiles/Plans/Final/PF000002000078.pdf"
+    },
+    {
+      "id": "PF000002000479",
+      "title": "擬定和美都市計畫（原公五、廣(停)五、住宅區【附五】變更為住宅區【附(一)】）細部計畫（原細14）",
+      "url": "https://urbangis.chcg.gov.tw/urbanfiles/Plans/Final/PF000002000479.pdf"
+    },
+    {
+      "id": "PF000002000074",
+      "title": "擬定和美都市計畫（原公一、91-10M計畫道路、住宅區【附一】變更為住宅區【附(一)】）細部計畫（原細13）",
+      "url": "https://urbangis.chcg.gov.tw/urbanfiles/Plans/Final/PF000002000074.pdf"
+    }
+  ],
+  "items": [
+    {
+      "way": [
+        127470690
+      ],
+      "osm_name": "七寮路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "比對主計畫表2-4、圖2-1/2-2及核定重製圖；數條斷續現況路分布在仁昌路南側、仁愛路北側，未見七寮路之編號對照。原細17僅在仁愛路以南，不能因鄰近而套用細17。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 286,
+      "input_mid": [
+        24.10555,
+        120.50172
+      ]
+    },
+    {
+      "way": [
+        717475000
+      ],
+      "osm_name": "七寮路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "比對主計畫表2-4、圖2-1/2-2及核定重製圖；數條斷續現況路分布在仁昌路南側、仁愛路北側，未見七寮路之編號對照。原細17僅在仁愛路以南，不能因鄰近而套用細17。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 103,
+      "input_mid": [
+        24.105354,
+        120.495786
+      ]
+    },
+    {
+      "way": [
+        717475001
+      ],
+      "osm_name": "七寮路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "比對主計畫表2-4、圖2-1/2-2及核定重製圖；數條斷續現況路分布在仁昌路南側、仁愛路北側，未見七寮路之編號對照。原細17僅在仁愛路以南，不能因鄰近而套用細17。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 99,
+      "input_mid": [
+        24.105454,
+        120.496706
+      ]
+    },
+    {
+      "way": [
+        979647499
+      ],
+      "osm_name": "七寮路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "比對主計畫表2-4、圖2-1/2-2及核定重製圖；數條斷續現況路分布在仁昌路南側、仁愛路北側，未見七寮路之編號對照。原細17僅在仁愛路以南，不能因鄰近而套用細17。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 88,
+      "input_mid": [
+        24.106124,
+        120.494174
+      ]
+    },
+    {
+      "way": [
+        717475002
+      ],
+      "osm_name": "七寮路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "比對主計畫表2-4、圖2-1/2-2及核定重製圖；數條斷續現況路分布在仁昌路南側、仁愛路北側，未見七寮路之編號對照。原細17僅在仁愛路以南，不能因鄰近而套用細17。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 49,
+      "input_mid": [
+        24.105685,
+        120.497507
+      ]
+    },
+    {
+      "way": [
+        817849304
+      ],
+      "osm_name": "仁中街",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "位於仁安路旁住宅街廓，未在表2-4找到名稱；核定重製圖未提供本街逐條對照，未取得私設通路或細部計畫劃設證據。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 103,
+      "input_mid": [
+        24.109716,
+        120.499052
+      ]
+    },
+    {
+      "way": [
+        260451469
+      ],
+      "osm_name": "仁和路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "位於鹿和路東側，不能因與和靖路61號共用路口就把61號延伸套到本段；圖面及表列起迄不足以確認。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 160,
+      "input_mid": [
+        24.107616,
+        120.494182
+      ]
+    },
+    {
+      "way": [
+        448505434
+      ],
+      "osm_name": "仁里路",
+      "category": "main_plan",
+      "plan_code": "42-10M",
+      "plan_name": "和美主要計畫",
+      "role": "次要及出入道路",
+      "width_m": 10,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 28,
+          "quote": "42-10M　自50號道路至15號道路　10　482　愛鄉路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000003000752",
+          "page": 1,
+          "quote": "圖面42號道路由50號道路向南再向東接15號道路，位於細17東側。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "likely",
+      "notes": "推論為42號道路南側東西向段。OSM愛鄉路127470637接仁親路50後向南，續接本way至愛國路15；合計約495m，接近表列482m。不能只用愛鄉路單一路名，否則會漏掉本段仁里路。",
+      "input_len_m": 245,
+      "input_mid": [
+        24.10361,
+        120.500499
+      ]
+    },
+    {
+      "way": [
+        273443737
+      ],
+      "osm_name": "和健一街",
+      "category": "detail_plan",
+      "plan_code": "細-2",
+      "plan_name": "原細14（原公五、廣停五變更為住宅區）",
+      "role": "細部計畫道路",
+      "width_m": 8,
+      "evidence": [
+        {
+          "doc": "PF000002000479",
+          "page": 41,
+          "quote": "其中細-1號道路與細-4號道路為10公尺寬，為計畫區內之主要道路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000479",
+          "page": 42,
+          "quote": "細-2號道路與細-3號道路為8公尺寬，為區內之次要道路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000479",
+          "page": 43,
+          "quote": "圖六標示「細-1→10m」「細-2→8m」「細-3→8m」「細-4→10m」。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "verified",
+      "notes": "依圖六與現況三個交會點辨識；原細14專用編號。圖面編號為細-1等，未改寫成細10M-1以免混淆其他計畫。",
+      "input_len_m": 122,
+      "input_mid": [
+        24.105649,
+        120.492273
+      ]
+    },
+    {
+      "way": [
+        761399900
+      ],
+      "osm_name": "和健二街",
+      "category": "detail_plan",
+      "plan_code": "細-1、細-4",
+      "plan_name": "原細14（原公五、廣停五變更為住宅區）",
+      "role": "細部計畫道路",
+      "width_m": 10,
+      "evidence": [
+        {
+          "doc": "PF000002000479",
+          "page": 41,
+          "quote": "其中細-1號道路與細-4號道路為10公尺寬，為計畫區內之主要道路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000479",
+          "page": 42,
+          "quote": "細-2號道路與細-3號道路為8公尺寬，為區內之次要道路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000479",
+          "page": 43,
+          "quote": "圖六標示「細-1→10m」「細-2→8m」「細-3→8m」「細-4→10m」。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "verified",
+      "notes": "本way跨兩個細部計畫編號，需於和愛街口分段。",
+      "segments": [
+        {
+          "way": [
+            761399900
+          ],
+          "from": [
+            24.1070149,
+            120.4920321
+          ],
+          "to": [
+            24.1065731,
+            120.4919087
+          ],
+          "plan_code": "細-1"
+        },
+        {
+          "way": [
+            761399900
+          ],
+          "from": [
+            24.1065731,
+            120.4919087
+          ],
+          "to": [
+            24.1057946,
+            120.491687
+          ],
+          "plan_code": "細-4"
+        }
+      ],
+      "input_len_m": 139,
+      "input_mid": [
+        24.107015,
+        120.492032
+      ]
+    },
+    {
+      "way": [
+        260451470
+      ],
+      "osm_name": "和健路",
+      "category": "main_plan",
+      "plan_code": "56-10M",
+      "plan_name": "和美主要計畫",
+      "role": "次要及出入道路",
+      "width_m": 10,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "56-10M　自綠園道3至計畫區西側　10　395　和建路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000003000752",
+          "page": 1,
+          "quote": "圖面西南側標示「56」「10M」，自綠園道3向西至計畫界。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "likely",
+      "notes": "推論為表列和建路，起迄與395m長度吻合，OSM401.2m；未找到官方更名或勘誤，詳missing_in_osm。",
+      "input_len_m": 401,
+      "input_mid": [
+        24.10552,
+        120.492797
+      ]
+    },
+    {
+      "way": [
+        238543712
+      ],
+      "osm_name": "和善東路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "與和善路、和靖路相接；53號道路表列自55至21，61號自60至綠園道2，均不能單憑相似路名證明本彎折段為其延伸。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 150,
+      "input_mid": [
+        24.108875,
+        120.49309
+      ]
+    },
+    {
+      "way": [
+        874481977
+      ],
+      "osm_name": "和安街",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "位於和利路與永樂路一帶，主計畫另有廣場用地，故不能以短街或道路表漏名推定私路；尚未確認本街與用地邊界關係。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 139,
+      "input_mid": [
+        24.114388,
+        120.496353
+      ]
+    },
+    {
+      "way": [
+        273443735
+      ],
+      "osm_name": "和愛街",
+      "category": "detail_plan",
+      "plan_code": "細-3",
+      "plan_name": "原細14（原公五、廣停五變更為住宅區）",
+      "role": "細部計畫道路",
+      "width_m": 8,
+      "evidence": [
+        {
+          "doc": "PF000002000479",
+          "page": 41,
+          "quote": "其中細-1號道路與細-4號道路為10公尺寬，為計畫區內之主要道路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000479",
+          "page": 42,
+          "quote": "細-2號道路與細-3號道路為8公尺寬，為區內之次要道路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000479",
+          "page": 43,
+          "quote": "圖六標示「細-1→10m」「細-2→8m」「細-3→8m」「細-4→10m」。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "verified",
+      "notes": "依圖六與現況三個交會點辨識；原細14專用編號。圖面編號為細-1等，未改寫成細10M-1以免混淆其他計畫。",
+      "input_len_m": 156,
+      "input_mid": [
+        24.105991,
+        120.493065
+      ]
+    },
+    {
+      "way": [
+        273443736
+      ],
+      "osm_name": "和旺街",
+      "category": "detail_plan",
+      "plan_code": "細-1",
+      "plan_name": "原細14（原公五、廣停五變更為住宅區）",
+      "role": "細部計畫道路",
+      "width_m": 10,
+      "evidence": [
+        {
+          "doc": "PF000002000479",
+          "page": 41,
+          "quote": "其中細-1號道路與細-4號道路為10公尺寬，為計畫區內之主要道路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000479",
+          "page": 42,
+          "quote": "細-2號道路與細-3號道路為8公尺寬，為區內之次要道路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000479",
+          "page": 43,
+          "quote": "圖六標示「細-1→10m」「細-2→8m」「細-3→8m」「細-4→10m」。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "verified",
+      "notes": "依圖六與現況三個交會點辨識；原細14專用編號。圖面編號為細-1等，未改寫成細10M-1以免混淆其他計畫。",
+      "input_len_m": 148,
+      "input_mid": [
+        24.106386,
+        120.493321
+      ]
+    },
+    {
+      "way": [
+        127214698
+      ],
+      "osm_name": "和潭路",
+      "category": "main_plan",
+      "plan_code": "66-10M",
+      "plan_name": "和美主要計畫",
+      "role": "次要及出入道路",
+      "width_m": 10,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "66-10M　自10號道路至計畫區北側　10　342　義民路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000003000752",
+          "page": 1,
+          "quote": "圖面「66」「10M」位於工乙六及細十三東側。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "likely",
+      "notes": "推論為義民路66-10M；僅本way北段對照，不含德美路以南的和潭路。北端細微越界不能用近似界線確定，保留整段候選。",
+      "input_len_m": 353,
+      "input_mid": [
+        24.120564,
+        120.499593
+      ]
+    },
+    {
+      "way": [
+        260449866
+      ],
+      "osm_name": "和潭路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已找到北段127214698推定為66號，但本段位於德美路以南，與66號「至計畫區北側」的起迄不合；未找到其他明文編號對照。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 302,
+      "input_mid": [
+        24.116737,
+        120.498203
+      ]
+    },
+    {
+      "way": [
+        260440392
+      ],
+      "osm_name": "和潭路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已找到北段127214698推定為66號，但本段位於德美路以南，與66號「至計畫區北側」的起迄不合；未找到其他明文編號對照。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 99,
+      "input_mid": [
+        24.117501,
+        120.498706
+      ]
+    },
+    {
+      "way": [
+        127470657
+      ],
+      "osm_name": "大佃路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "比對主計畫南側圖面及12號彰和路、15號愛國路；公路身分不能代替都市計畫身分，未找到本現況線形與計畫編號的可靠對照。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 427,
+      "input_mid": [
+        24.106525,
+        120.501366
+      ]
+    },
+    {
+      "way": [
+        979647469
+      ],
+      "osm_name": "孝基路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "位於美寮路與忠明路一帶，未在表2-4列名；沒有可核實細部道路編號，暫不依住宅現況推定私路。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 77,
+      "input_mid": [
+        24.111877,
+        120.501593
+      ]
+    },
+    {
+      "way": [
+        127304825
+      ],
+      "osm_name": "孝思路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "德美路附近住宅區現況路，未在表2-4列名；未查得指定細部計畫編號或非計畫道路的明文證據。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 107,
+      "input_mid": [
+        24.115329,
+        120.500923
+      ]
+    },
+    {
+      "way": [
+        761375286
+      ],
+      "osm_name": "孝悌路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "檢視主表89-8M（未開闢）及核定圖；此現況彎折支路未完整接到孝文路79號，不能認定為89號。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 151,
+      "input_mid": [
+        24.110477,
+        120.503468
+      ]
+    },
+    {
+      "way": [
+        761375287
+      ],
+      "osm_name": "孝悌路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "檢視主表89-8M（未開闢）及核定圖；此現況彎折支路未完整接到孝文路79號，不能認定為89號。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 47,
+      "input_mid": [
+        24.110409,
+        120.502829
+      ]
+    },
+    {
+      "way": [
+        761375301
+      ],
+      "osm_name": "孝昌路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "兩個way構成的現況路未在表2-4列名；僅因靠近忠善路75號不能將75號延伸過來，無具體對照。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 80,
+      "input_mid": [
+        24.114626,
+        120.500889
+      ]
+    },
+    {
+      "way": [
+        127304766
+      ],
+      "osm_name": "孝昌路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "兩個way構成的現況路未在表2-4列名；僅因靠近忠善路75號不能將75號延伸過來，無具體對照。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 41,
+      "input_mid": [
+        24.114626,
+        120.500889
+      ]
+    },
+    {
+      "way": [
+        127214767
+      ],
+      "osm_name": "孝義路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "位於計畫東側邊緣；清單53m是近似區界裁切結果，不是整個way長度。核定圖無可確定之對照，區界鄰近不能判整條outside。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 53,
+      "input_mid": [
+        24.113622,
+        120.510272
+      ]
+    },
+    {
+      "way": [
+        127304725
+      ],
+      "osm_name": "平等路",
+      "category": "main_plan",
+      "plan_code": "26-10M",
+      "plan_name": "和美主要計畫",
+      "role": "次要及出入道路",
+      "width_m": 10,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 28,
+          "quote": "26-10M　自24號道路至55號道路　10　535　平林路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000003000752",
+          "page": 1,
+          "quote": "圖面標示「26」「10M」的東側彎曲路段。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "likely",
+      "notes": "推論為26-10M東段：東端接24-10M（和利路），向西接OSM和林路並跨道周路，線形及起迄吻合；計畫路名平林與OSM平等不同，未有更名公告。",
+      "input_len_m": 274,
+      "input_mid": [
+        24.114799,
+        120.493546
+      ]
+    },
+    {
+      "way": [
+        264569930
+      ],
+      "osm_name": "德園街",
+      "category": "detail_plan",
+      "plan_code": "細9M-1",
+      "plan_name": "原細15（原公兒二變更為住宅區）",
+      "role": "細部計畫道路",
+      "width_m": 9,
+      "evidence": [
+        {
+          "doc": "PF000002000078",
+          "page": 42,
+          "quote": "細9M-1　10-16M(德美路)　德美公園　9　75",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000078",
+          "page": 43,
+          "quote": "圖5-3分別畫出德美路至德美公園、和頭路至公(兒)的兩條9M道路。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "likely",
+      "notes": "位置及方向吻合；OSM為81m／57m的現況中心線，與表列75m／64m端點略有差異。原細15不是原細14，避免混淆。",
+      "input_len_m": 81,
+      "input_mid": [
+        24.116014,
+        120.499422
+      ]
+    },
+    {
+      "way": [
+        761375288
+      ],
+      "osm_name": "忠仁街",
+      "category": "detail_plan",
+      "plan_code": "細8M-1、細8M-2",
+      "plan_name": "原細16（原公兒六等變更為住宅區）",
+      "role": "細部計畫道路",
+      "width_m": 8,
+      "evidence": [
+        {
+          "doc": "PF000002000081",
+          "page": 43,
+          "quote": "細8M-1　79-12M(孝文路)　細8M-2　8　187；細8M-2　細8M-1　細8M-3　8　48",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000081",
+          "page": 44,
+          "quote": "圖5-3：北側長支線標細8M-1，東側短連接線標細8M-2。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "verified",
+      "notes": "同一way包含北側187m支線與東側48m連接線；依geometry轉折切分，不把整段只編成細8M-1。",
+      "segments": [
+        {
+          "way": [
+            761375288
+          ],
+          "from": [
+            24.1094595,
+            120.5044268
+          ],
+          "to": [
+            24.1089709,
+            120.5062135
+          ],
+          "plan_code": "細8M-1"
+        },
+        {
+          "way": [
+            761375288
+          ],
+          "from": [
+            24.1089709,
+            120.5062135
+          ],
+          "to": [
+            24.1086196,
+            120.5061265
+          ],
+          "plan_code": "細8M-2"
+        }
+      ],
+      "input_len_m": 232,
+      "input_mid": [
+        24.109459,
+        120.504427
+      ]
+    },
+    {
+      "way": [
+        761375289
+      ],
+      "osm_name": "忠愛街",
+      "category": "detail_plan",
+      "plan_code": "細8M-3",
+      "plan_name": "原細16（原公兒六等變更為住宅區）",
+      "role": "細部計畫道路",
+      "width_m": 8,
+      "evidence": [
+        {
+          "doc": "PF000002000081",
+          "page": 43,
+          "quote": "細8M-3　細8M-2　79-12M(孝文路)　8　185",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000081",
+          "page": 44,
+          "quote": "圖5-3南側支線標示「細8M-3」。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "verified",
+      "notes": "南側支線，OSM188m，與185m表列長度及接孝文路起迄吻合。",
+      "input_len_m": 188,
+      "input_mid": [
+        24.10862,
+        120.506126
+      ]
+    },
+    {
+      "way": [
+        761375305
+      ],
+      "osm_name": "惠中街",
+      "category": "detail_plan",
+      "plan_code": "細-11m-1",
+      "plan_name": "原細13（原公一、91-10M變更為住宅區）",
+      "role": "細部計畫道路",
+      "width_m": 9,
+      "evidence": [
+        {
+          "doc": "PF000002000074",
+          "page": 19,
+          "quote": "南北向則配置一條9m計畫細部道路，一條8m細部計畫道路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000074",
+          "page": 21,
+          "quote": "細-11m-1　9　53　本細部計畫區劃設",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000003000752",
+          "page": 1,
+          "quote": "「細十三」範圍位於德美路北側、66號道路西側，圖中三條區內道路成迴路。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "likely",
+      "notes": "依位置、方向與長度配對，未找到可讀的逐條編號細部計畫圖；表五-五-一的細-10m-1／細-11m-1編號與9m寬度不一致，忠實保留原表，不自行改正。",
+      "input_len_m": 57,
+      "input_mid": [
+        24.118904,
+        120.498158
+      ]
+    },
+    {
+      "way": [
+        717475004
+      ],
+      "osm_name": "惠來五街",
+      "category": "detail_plan",
+      "plan_code": "細10M-1",
+      "plan_name": "原細17（原公七、廣停六等變更為住宅區）",
+      "role": "細部計畫道路",
+      "width_m": 10,
+      "evidence": [
+        {
+          "doc": "PF000002000082",
+          "page": 42,
+          "quote": "主要道路　細10M-1　14米仁愛路　細8M-1　10　249",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000082",
+          "page": 40,
+          "quote": "圖5-2標示「細10M-1」「細8M-1」「細8M-2」。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "verified",
+      "notes": "南北主線；OSM261m對照表列249m，端點差異待樁位。編號僅在原細17範圍有效，不可與其他細部計畫同號道路合併。",
+      "input_len_m": 261,
+      "input_mid": [
+        24.1043,
+        120.497042
+      ]
+    },
+    {
+      "way": [
+        264569931
+      ],
+      "osm_name": "惠安街",
+      "category": "detail_plan",
+      "plan_code": "細9M-2",
+      "plan_name": "原細15（原公兒二變更為住宅區）",
+      "role": "細部計畫道路",
+      "width_m": 9,
+      "evidence": [
+        {
+          "doc": "PF000002000078",
+          "page": 42,
+          "quote": "細9M-2　64-10M(和頭路)　計畫區內公(兒)用地　9　64",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000078",
+          "page": 43,
+          "quote": "圖5-3分別畫出德美路至德美公園、和頭路至公(兒)的兩條9M道路。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "likely",
+      "notes": "位置及方向吻合；OSM為81m／57m的現況中心線，與表列75m／64m端點略有差異。原細15不是原細14，避免混淆。",
+      "input_len_m": 57,
+      "input_mid": [
+        24.115825,
+        120.499944
+      ]
+    },
+    {
+      "way": [
+        264569937
+      ],
+      "osm_name": "惠文街",
+      "category": "detail_plan",
+      "plan_code": "細-10m-1",
+      "plan_name": "原細13（原公一、91-10M變更為住宅區）",
+      "role": "細部計畫道路",
+      "width_m": 9,
+      "evidence": [
+        {
+          "doc": "PF000002000074",
+          "page": 19,
+          "quote": "南北向則配置一條9m計畫細部道路，一條8m細部計畫道路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000074",
+          "page": 21,
+          "quote": "細-10m-1　9　172　本細部計畫區劃設",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000003000752",
+          "page": 1,
+          "quote": "「細十三」範圍位於德美路北側、66號道路西側，圖中三條區內道路成迴路。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "likely",
+      "notes": "依位置、方向與長度配對，未找到可讀的逐條編號細部計畫圖；表五-五-一的細-10m-1／細-11m-1編號與9m寬度不一致，忠實保留原表，不自行改正。",
+      "input_len_m": 171,
+      "input_mid": [
+        24.117974,
+        120.497638
+      ]
+    },
+    {
+      "way": [
+        264569938
+      ],
+      "osm_name": "惠民街",
+      "category": "detail_plan",
+      "plan_code": "細-8m-1",
+      "plan_name": "原細13（原公一、91-10M變更為住宅區）",
+      "role": "細部計畫道路",
+      "width_m": 8,
+      "evidence": [
+        {
+          "doc": "PF000002000074",
+          "page": 19,
+          "quote": "南北向則配置一條9m計畫細部道路，一條8m細部計畫道路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000074",
+          "page": 21,
+          "quote": "細-8m-1　8　164　本細部計畫區劃設",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000003000752",
+          "page": 1,
+          "quote": "「細十三」範圍位於德美路北側、66號道路西側，圖中三條區內道路成迴路。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "likely",
+      "notes": "依位置、方向與長度配對，未找到可讀的逐條編號細部計畫圖；表五-五-一的細-10m-1／細-11m-1編號與9m寬度不一致，忠實保留原表，不自行改正。",
+      "input_len_m": 163,
+      "input_mid": [
+        24.117695,
+        120.498275
+      ]
+    },
+    {
+      "way": [
+        274483451
+      ],
+      "osm_name": "東光路",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "本way向東延伸很遠，清單238m只代表近似計畫區內部分；檢視原細16圖5-3，細8M-2僅為忠仁／忠愛間短連接線，不能延伸套到東光路。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 238,
+      "input_mid": [
+        24.108739,
+        120.506299
+      ]
+    },
+    {
+      "way": [
+        260311688
+      ],
+      "osm_name": "鹿和路六段",
+      "category": "main_plan",
+      "plan_code": "廣3",
+      "plan_name": "和美主要計畫",
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 10,
+          "quote": "倡和街、中正路、中山路、鹿和路；道路用地→廣場用地",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 27,
+          "quote": "廣3　1.74　文(小)1東側",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000003000752",
+          "page": 1,
+          "quote": "圖面標示「廣3」，紫紅色帶由文(小)1東側延伸至綠園道2交會處。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "verified",
+      "notes": "本段位於主要計畫廣場用地廣3，非表2-4道路，因此沒有道路編號或道路功能層級。category=main_plan 在本筆僅表示已由主要計畫確認的公共設施；不得當成主要計畫「道路」渲染。role與width_m為null；廣3面積包含其他範圍，不能把1.74公頃全算本段。圖面引文為人工讀圖標示／描述，非文字層摘錄。",
+      "facility_type": "廣場用地",
+      "input_len_m": 442,
+      "input_mid": [
+        24.112057,
+        120.496991
+      ]
+    },
+    {
+      "way": [
+        127470669
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 南側可能為彰和路交通分流線或既有農路；尚未取得計畫12號道路的樁位套繪，保留未定。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 233,
+      "input_mid": [
+        24.104453,
+        120.502165
+      ]
+    },
+    {
+      "way": [
+        717475006
+      ],
+      "osm_name": "",
+      "category": "detail_plan",
+      "plan_code": "細8M-1",
+      "plan_name": "原細17（原公七、廣停六等變更為住宅區）",
+      "role": "細部計畫道路",
+      "width_m": 8,
+      "evidence": [
+        {
+          "doc": "PF000002000082",
+          "page": 42,
+          "quote": "細8M-1　計畫區東側　細8M-2　8　190",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000082",
+          "page": 40,
+          "quote": "圖5-2標示「細10M-1」「細8M-1」「細8M-2」。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "verified",
+      "notes": "南側東西向；OSM184m，起迄吻合。編號僅在原細17範圍有效，不可與其他細部計畫同號道路合併。",
+      "input_len_m": 184,
+      "input_mid": [
+        24.101845,
+        120.496039
+      ]
+    },
+    {
+      "way": [
+        979647482
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 163,
+      "input_mid": [
+        24.117365,
+        120.497489
+      ]
+    },
+    {
+      "way": [
+        360840927
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 舊市區存在廣場用地；尚未完成這條小路與廣場界線的精確比對，不判定為私設通路。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 157,
+      "input_mid": [
+        24.112513,
+        120.497179
+      ]
+    },
+    {
+      "way": [
+        958552460
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 本次檢查美寮路、德美路周邊規劃街廓，尚無可核對此現況小路的細部計畫編號。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 151,
+      "input_mid": [
+        24.113468,
+        120.49897
+      ]
+    },
+    {
+      "way": [
+        717475005
+      ],
+      "osm_name": "",
+      "category": "detail_plan",
+      "plan_code": "細8M-2",
+      "plan_name": "原細17（原公七、廣停六等變更為住宅區）",
+      "role": "細部計畫道路",
+      "width_m": 8,
+      "evidence": [
+        {
+          "doc": "PF000002000082",
+          "page": 42,
+          "quote": "細8M-2　細10M-1　細8M-1　8　142",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000082",
+          "page": 40,
+          "quote": "圖5-2標示「細10M-1」「細8M-1」「細8M-2」。",
+          "kind": "figure_description"
+        }
+      ],
+      "confidence": "verified",
+      "notes": "西南折線；OSM144m，起迄吻合。編號僅在原細17範圍有效，不可與其他細部計畫同號道路合併。",
+      "input_len_m": 144,
+      "input_mid": [
+        24.102692,
+        120.496618
+      ]
+    },
+    {
+      "way": [
+        958552461
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 本次檢查美寮路、德美路周邊規劃街廓，尚無可核對此現況小路的細部計畫編號。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 133,
+      "input_mid": [
+        24.11295,
+        120.501434
+      ]
+    },
+    {
+      "way": [
+        360840925
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 舊市區存在廣場用地；尚未完成這條小路與廣場界線的精確比對，不判定為私設通路。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 120,
+      "input_mid": [
+        24.113361,
+        120.496647
+      ]
+    },
+    {
+      "way": [
+        1194666590
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 舊市區存在廣場用地；尚未完成這條小路與廣場界線的精確比對，不判定為私設通路。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 108,
+      "input_mid": [
+        24.113398,
+        120.497486
+      ]
+    },
+    {
+      "way": [
+        958552463
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 本次檢查美寮路、德美路周邊規劃街廓，尚無可核對此現況小路的細部計畫編號。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 104,
+      "input_mid": [
+        24.114535,
+        120.500711
+      ]
+    },
+    {
+      "way": [
+        445941165
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 89,
+      "input_mid": [
+        24.113465,
+        120.503912
+      ]
+    },
+    {
+      "way": [
+        403642441
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 位於仁愛路北側，原細17範圍在仁愛路南側，不能套用細10M-1。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 87,
+      "input_mid": [
+        24.1043,
+        120.497042
+      ]
+    },
+    {
+      "way": [
+        1417999965
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 本次檢查美寮路、德美路周邊規劃街廓，尚無可核對此現況小路的細部計畫編號。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 84,
+      "input_mid": [
+        24.114244,
+        120.499883
+      ]
+    },
+    {
+      "way": [
+        264569940
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 位於原細13附近，但不在三條已配對之區內道路中，不能以鄰近套編號。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 73,
+      "input_mid": [
+        24.119269,
+        120.497269
+      ]
+    },
+    {
+      "way": [
+        1417999741
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 本次檢查美寮路、德美路周邊規劃街廓，尚無可核對此現況小路的細部計畫編號。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 73,
+      "input_mid": [
+        24.114887,
+        120.501197
+      ]
+    },
+    {
+      "way": [
+        1417999817
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 本次檢查美寮路、德美路周邊規劃街廓，尚無可核對此現況小路的細部計畫編號。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 60,
+      "input_mid": [
+        24.113074,
+        120.500451
+      ]
+    },
+    {
+      "way": [
+        263221634
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 與仁宇路相接的短支線；無法確認是否落在40號道路走廊內。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 56,
+      "input_mid": [
+        24.102325,
+        120.4924
+      ]
+    },
+    {
+      "way": [
+        260412033
+      ],
+      "osm_name": "",
+      "category": "main_plan",
+      "plan_code": "綠園道2-25M",
+      "plan_name": "和美主要計畫",
+      "role": "聯外道路",
+      "width_m": 25,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 22,
+          "quote": "綠園道2(鹿和路)；向北接至綠園道1(道周路)；計畫寬度為25公尺",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000003000752",
+          "page": 1,
+          "quote": "鹿和路與道周路交會處標示綠園道2、25M。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "likely",
+      "notes": "推論為綠園道2與綠園道1交會處的槽化車道連接線，不是獨立新編號道路。25m是整個計畫走廊寬度，不是此支線的現況車道寬度；路口用地分界須樁位圖確認。",
+      "input_len_m": 54,
+      "input_mid": [
+        24.108273,
+        120.49464
+      ]
+    },
+    {
+      "way": [
+        1417999816
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 本次檢查美寮路、德美路周邊規劃街廓，尚無可核對此現況小路的細部計畫編號。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 52,
+      "input_mid": [
+        24.113427,
+        120.500353
+      ]
+    },
+    {
+      "way": [
+        52073334
+      ],
+      "osm_name": "",
+      "category": "main_plan",
+      "plan_code": "綠園道2-25M",
+      "plan_name": "和美主要計畫",
+      "role": "聯外道路",
+      "width_m": 25,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 22,
+          "quote": "綠園道2(鹿和路)；向北接至綠園道1(道周路)；計畫寬度為25公尺",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000003000752",
+          "page": 1,
+          "quote": "鹿和路與道周路交會處標示綠園道2、25M。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "likely",
+      "notes": "推論為綠園道2與綠園道1交會處的槽化車道連接線，不是獨立新編號道路。25m是整個計畫走廊寬度，不是此支線的現況車道寬度；路口用地分界須樁位圖確認。",
+      "input_len_m": 50,
+      "input_mid": [
+        24.108714,
+        120.494555
+      ]
+    },
+    {
+      "way": [
+        1418000209
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 50,
+      "input_mid": [
+        24.115806,
+        120.497952
+      ]
+    },
+    {
+      "way": [
+        1417999979
+      ],
+      "osm_name": "",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 本次檢查美寮路、德美路周邊規劃街廓，尚無可核對此現況小路的細部計畫編號。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 48,
+      "input_mid": [
+        24.11388,
+        120.500587
+      ]
+    },
+    {
+      "way": [
+        654678722
+      ],
+      "osm_name": "無名",
+      "category": "unknown",
+      "plan_code": null,
+      "plan_name": null,
+      "role": null,
+      "width_m": null,
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 24,
+          "quote": "於上述聯外道路及主要道路之外，另劃設次要及出入道路，供各鄰里單元使用。",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "註：表內道路長度應依據核定計畫圖之實際釘樁測量長度為準。",
+          "kind": "text_excerpt"
+        }
+      ],
+      "confidence": "unverified",
+      "notes": "已比對主計畫表2-4與核定重製圖，未找到可確認的編號對照；OSM無名、道路形狀或長度相近均不足以判定計畫身分。 舊市區存在廣場用地；尚未完成這條小路與廣場界線的精確比對，不判定為私設通路。 這兩段引文只說明檢核背景與限制，並非證明本路為計畫／非計畫道路。",
+      "checked_sources": [
+        {
+          "doc": "PF000002000619",
+          "pages": [
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "doc": "PF000003000752",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "input_len_m": 102,
+      "input_mid": [
+        24.11105,
+        120.497061
+      ]
+    }
+  ],
+  "missing_in_osm": [
+    {
+      "plan_name": "和建路",
+      "plan_code": "56-10M",
+      "way": [
+        260451470
+      ],
+      "from": [
+        24.1055197,
+        120.4927971
+      ],
+      "to": [
+        24.1064415,
+        120.4889757
+      ],
+      "confidence": "likely",
+      "width_m": 10,
+      "role": "次要及出入道路",
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "56-10M　自綠園道3至計畫區西側　10　395　和建路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000003000752",
+          "page": 1,
+          "quote": "圖面西南側標示「56」「10M」，自綠園道3向西至計畫界。",
+          "kind": "figure_description"
+        }
+      ],
+      "notes": "推論為OSM和健路（401m）。東端接鹿和路，向西達計畫界，方向、起迄及395m表列長度皆吻合。未查得官方更名或勘誤文件，不能斷言和建為錯字；不含向西延伸至區外的273431196。"
+    },
+    {
+      "plan_name": "平林路",
+      "plan_code": "26-10M",
+      "way": [
+        127304725,
+        273431212
+      ],
+      "from": [
+        24.1147988,
+        120.4935465
+      ],
+      "to": [
+        24.113984,
+        120.4890401
+      ],
+      "confidence": "likely",
+      "width_m": 10,
+      "role": "次要及出入道路",
+      "segments": [
+        {
+          "way": [
+            127304725
+          ],
+          "from": [
+            24.1147988,
+            120.4935465
+          ],
+          "to": [
+            24.1136426,
+            120.4915122
+          ]
+        },
+        {
+          "way": [
+            273431212
+          ],
+          "from": [
+            24.1136426,
+            120.4915122
+          ],
+          "to": [
+            24.113984,
+            120.4890401
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 28,
+          "quote": "26-10M　自24號道路至55號道路　10　535　平林路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000002000586",
+          "page": 21,
+          "quote": "26-10M　自24號道路至55號道路　10　499　和林路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000003000752",
+          "page": 1,
+          "quote": "圖面「26」「10M」自24號道路向西跨綠園道1，接綠園道4北端。",
+          "kind": "figure_description"
+        }
+      ],
+      "notes": "推論為OSM平等路全線及和林路東西向段；和林路末段南北向屬綠園道4，已排除。主表起迄寫55但綠園道4已取代原26南端，須連同變更沿革讀取；不是新闢平林路或OSM漏畫。最西端轉彎與綠園道4界點未依樁位測定，取現有geometry轉角，故likely。"
+    },
+    {
+      "plan_name": "義民路",
+      "plan_code": "66-10M",
+      "way": [
+        127214698
+      ],
+      "from": [
+        24.1175006,
+        120.4987062
+      ],
+      "to": [
+        24.1205643,
+        120.499593
+      ],
+      "confidence": "likely",
+      "width_m": 10,
+      "role": "次要及出入道路",
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "66-10M　自10號道路至計畫區北側　10　342　義民路",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000003000752",
+          "page": 1,
+          "quote": "圖面「66」「10M」自德美路向北經細十三東側至計畫界。",
+          "kind": "figure_description"
+        }
+      ],
+      "notes": "推論對應OSM和潭路北段，way全長354.5m，南端接德美路，北端接四股圳沿岸路，符合主要計畫342m起迄。計畫道路界與OSM端點／近似計畫界有誤差；不據此把全條和潭路套成66號。尚無更名／正式路名勘誤證據。"
+    },
+    {
+      "plan_name": "計畫道路89-8M",
+      "plan_code": "89-8M",
+      "way": [],
+      "from": null,
+      "to": null,
+      "confidence": "unverified",
+      "width_m": 8,
+      "role": "次要及出入道路",
+      "evidence": [
+        {
+          "doc": "PF000002000619",
+          "page": 29,
+          "quote": "89-8M　自82號道路至79號道路　8　104　(未開闢)",
+          "kind": "text_excerpt"
+        },
+        {
+          "doc": "PF000003000752",
+          "page": 1,
+          "quote": "圖面「89」「8M」位於文(中)2西北、82號與79號道路之間。",
+          "kind": "figure_description"
+        }
+      ],
+      "notes": "核定圖可定位規劃走廊，但本次OSM資料未見連接孝友路82與孝文路79的同形完整way。不能把不接孝文路的孝悌路761375286/287硬套為89；空陣列表示找不到現有對應，不代表計畫不存在。"
+    }
+  ],
+  "changmei": {
+    "finding": "主計畫第23頁確認6號在南、7號在北，兩者各自接綠園道1。核定重製圖可辨6／7標記，但本次未能可靠定位兩者在OSM上的共同界點，因此不輸出推估切分座標；維持舊市區6／7、外環綠園道1的概略假說，不能當逐way定案。",
+    "evidence": [
+      {
+        "doc": "PF000002000619",
+        "page": 23,
+        "quote": "6號道路(彰美路)：北接至7號道路(彰美路)，南至接綠園道1(彰美路)，計畫寬度為16公尺，長度約為526公尺。"
+      },
+      {
+        "doc": "PF000002000619",
+        "page": 23,
+        "quote": "7號道路(彰美路)：北接至綠園道1(彰美路)，南至接6號道路(彰美路)，計畫寬度為14公尺，長度約為1,134公尺。"
+      },
+      {
+        "doc": "PF000003000752",
+        "page": 1,
+        "quote": "圖面可見彰美路6、7編號，未以地籍／樁位建立OSM切分對照。"
+      }
+    ],
+    "confidence": "unverified",
+    "notes": "文字所載南北順序已確認；unverified是指精確範圍未證實。不可用道路長度直接在OSM上內插切點。"
+  },
+  "methodology": {
+    "date": "2026-12-04",
+    "page_numbering": "evidence.page均為PDF從1開始的頁次；圖面描述另標kind=figure_description，不是逐字原文；文字摘錄將換行／空白正規化。",
+    "scope": "items逐一涵蓋unlisted_roads.json的60個way；input_len_m和input_mid沿用輸入，常為近似計畫界內裁切統計，不是完整way長度或真正幾何中心。",
+    "null_semantics": "null代表未確認或不適用；width_m不可用0表示未知。unknown並非not_plan；沒有確定證據時不宣稱私設通路或計畫區外。",
+    "category_exception": "鹿和路廣3的main_plan表示主要計畫已確認的廣場用地，非道路表編號；facility_type明列廣場用地、role=null。下游需排除此例的道路分級。",
+    "geometry": "from/to及segments點均取自現有OSM geometry，非樁位；likely端點仍有計畫走廊與現況中心線差異。"
+  }
+}
