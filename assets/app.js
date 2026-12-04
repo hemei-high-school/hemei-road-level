@@ -20,14 +20,16 @@ const SCHEMES = {
   },
   pl: {
     name: '都市計畫法', title: '依和美主要計畫道路層級',
-    hint: '依《變更和美主要計畫（第四次通盤檢討）》道路編號表。計畫書只列聯外、主要，其餘合稱「次要及出入道路」，這裡照原文不拆。黑色虛線框是都市計畫區（由國土測繪中心圖資反推的近似界線）；框外不標。',
+    hint: '依《變更和美主要計畫（第四次通盤檢討）》道路編號表。計畫書只列聯外、主要，其餘合稱「次要及出入道路」，這裡照原文不拆。綠園道是一種用地，不是層級：道周路、鹿和路既是綠園道也是聯外道路，所以畫成層級線外側的綠框。黑色虛線框是都市計畫區（由國土測繪中心圖資反推的近似界線）；框外不標。',
     cats: [
       {label: '聯外道路', ds: '通往鄰近鄉鎮的幹道', color: '#c0392b', w: 6.5},
       {label: '主要道路', ds: '計畫區內的骨幹道路', color: '#e08e0b', w: 5},
       {label: '次要及出入道路', ds: '計畫書合併列出', color: '#1d6fb8', w: 3.5},
-      {label: '綠園道', ds: '綠園道 4–8，計畫書未寫層級', color: '#2e8b57', w: 4.5},
+      {label: '層級未載明', ds: '綠園道 4–8，計畫書沒寫層級', color: '#7a3fc2', w: 4},
       {label: '道路表未列', ds: '計畫區內、沒有計畫編號的路', color: '#7b8389', w: 1.6, faint: true},
       {label: '計畫區外', hidden: true},
+      // 綠園道是「用地」不是層級：道周路、鹿和路既是綠園道也是聯外道路，所以畫成疊在層級線外側的綠框
+      {label: '綠園道用地', ds: '綠框，疊在層級顏色外側', color: '#2e8b57', w: 6, casing: true},
     ],
   },
 };
@@ -48,14 +50,14 @@ const save = () => { try { localStorage.setItem(LKEY, JSON.stringify(S)); } catc
 function catOf(key) {
   const [g, id] = key.split(':');
   if (g === 'cu') { const c = S.custom.find(c => c.id === id); return c ? {label: c.label || '（未命名）', color: c.color, g} : null; }
-  const c = SCHEMES[g].cats[+id]; return c ? {label: c.label, color: c.color, g} : null;
+  const c = SCHEMES[g].cats[+id]; return c && !c.hidden ? {label: c.label, color: c.color, g, casing: !!c.casing} : null;
 }
 
 /* ---------- 路網 ---------- */
 const NN = R.n.length / 2, LAT = new Float64Array(NN), LON = new Float64Array(NN);
 for (let i = 0; i < NN; i++) { LAT[i] = 24 + R.n[2 * i]; LON[i] = 120 + R.n[2 * i + 1]; }
 // 每段：[路名, 公路類別, 公路編號, 公路信心, 都計類別, 計畫編號, 都計信心, ...節點]
-const PIECES = R.p.map(p => ({nm: R.s[p[0]], h: p[1], hn: R.s[p[2]], hc: p[3], p: p[4], pc: R.s[p[5]], pcf: p[6], ids: p.slice(7)}));
+const PIECES = R.p.map(p => ({nm: R.s[p[0]], h: p[1], hn: R.s[p[2]], hc: p[3], p: p[4], pc: R.s[p[5]], pcf: p[6], g: p[7], ids: p.slice(8)}));
 const KX = 111320 * Math.cos(24.11 * Math.PI / 180), KY = 110574;
 function hv(a1, o1, a2, o2) { const r = Math.PI / 180, dA = (a2 - a1) * r, dO = (o2 - o1) * r;
   const h = Math.sin(dA / 2) ** 2 + Math.cos(a1 * r) * Math.cos(a2 * r) * Math.sin(dO / 2) ** 2; return 12742000 * Math.asin(Math.sqrt(h)); }
@@ -123,15 +125,20 @@ function drawPreset() {
   presetLayer.clearLayers(); labelLayer.clearLayers();
   if (!S.preset || S.scheme === 'cu') return;
   const sch = SCHEMES[S.scheme], k = zw();
-  const groups = sch.cats.map(() => ({solid: [], dash: []}));
+  const groups = sch.cats.map(() => ({solid: [], dash: []})), greens = [];
   for (const pc of PIECES) {
     const ci = S.scheme === 'hw' ? pc.h : pc.p, cf = S.scheme === 'hw' ? pc.hc : pc.pcf;
     if (sch.cats[ci].hidden) continue;
+    if (S.scheme === 'pl' && pc.g) greens.push(ptsOf(pc));
     groups[ci][(cf === 1 || cf === 3) && !sch.cats[ci].faint ? 'dash' : 'solid'].push(ptsOf(pc));
   }
   if (S.scheme === 'pl') L.polygon(bLatLng, {renderer: rPreset, interactive: false, color: '#1f2523', weight: 2, dashArray: '8 6', fill: false}).addTo(presetLayer);
+  // 綠園道外框最先畫，層級線（含白邊）疊在中間
+  if (greens.length) { const gw = SCHEMES.pl.cats[0].w * k;
+    L.polyline(greens, {renderer: rPreset, interactive: false, color: '#fff', weight: gw + 13, lineCap: 'round', lineJoin: 'round', opacity: .9}).addTo(presetLayer);
+    L.polyline(greens, {renderer: rPreset, interactive: false, color: SCHEMES.pl.cats[6].color, weight: gw + 10, lineCap: 'round', lineJoin: 'round'}).addTo(presetLayer); }
   // 先畫細的、再畫粗的；粗線先鋪白邊
-  const order = sch.cats.map((c, i) => i).filter(i => !sch.cats[i].hidden).sort((a, b) => sch.cats[a].w - sch.cats[b].w);
+  const order = sch.cats.map((c, i) => i).filter(i => !sch.cats[i].hidden && !sch.cats[i].casing).sort((a, b) => sch.cats[a].w - sch.cats[b].w);
   for (const i of order) { const c = sch.cats[i], g = groups[i];
     if (c.faint) { L.polyline(g.solid, {renderer: rPreset, interactive: false, color: c.color, weight: c.w * k, opacity: .6}).addTo(presetLayer); continue; }
     for (const kind of ['solid', 'dash']) if (g[kind].length) {
@@ -170,8 +177,11 @@ function drawLines() {
   drawLayer.clearLayers();
   const k = zw(), w = 6.5 * k;
   const lines = S.lines.map(l => ({l, c: catOf(l.cat), pts: linePts(l)})).filter(x => x.c && x.pts.length);
-  for (const x of lines) if (x.pts.length > 1) L.polyline(x.pts, {renderer: rDrawTop, interactive: false, color: '#fff', weight: w + 4, lineCap: 'round', lineJoin: 'round'}).addTo(drawLayer);
-  for (const x of lines) if (x.pts.length > 1) L.polyline(x.pts, {renderer: rDrawTop, interactive: false, color: x.c.color, weight: w, lineCap: 'round', lineJoin: 'round'}).addTo(drawLayer);
+  // 綠園道筆畫成空心綠框，先畫；之後在同一條路畫的層級線會落在框中間
+  for (const x of lines) if (x.c.casing && x.pts.length > 1) for (const [col, ww] of [['#fff', w + 13], [x.c.color, w + 9], ['#fff', w + 1]])
+    L.polyline(x.pts, {renderer: rDrawTop, interactive: false, color: col, weight: ww, lineCap: 'round', lineJoin: 'round'}).addTo(drawLayer);
+  for (const x of lines) if (!x.c.casing && x.pts.length > 1) L.polyline(x.pts, {renderer: rDrawTop, interactive: false, color: '#fff', weight: w + 4, lineCap: 'round', lineJoin: 'round'}).addTo(drawLayer);
+  for (const x of lines) if (!x.c.casing && x.pts.length > 1) L.polyline(x.pts, {renderer: rDrawTop, interactive: false, color: x.c.color, weight: w, lineCap: 'round', lineJoin: 'round'}).addTo(drawLayer);
   const last = S.lines[S.lines.length - 1];
   for (const x of lines) {
     const isOpen = S.open && x.l === last;
@@ -229,7 +239,7 @@ function showInfo(latlng) {
   L.popup({maxWidth: 280}).setLatLng(latlng).setContent(
     `<div class="pop"><b>${pc.nm || '（地圖上沒有路名）'}</b><table>
       <tr><td>公路法</td><td>${pc.hn && pc.h < 4 ? pc.hn : hc}${conf(pc.hc)}</td></tr>
-      <tr><td>都市計畫</td><td>${plTxt}${pc.p === 5 ? '' : conf(pc.pcf)}</td></tr></table>
+      <tr><td>都市計畫</td><td>${plTxt}${pc.p === 5 ? '' : conf(pc.pcf)}</td></tr>${pc.g ? '<tr><td>用地</td><td>綠園道用地</td></tr>' : ''}</table>
       <div class="c" style="margin-top:6px">詳細條文與來源請查「路的身分證」</div></div>`).openOn(map);
 }
 
@@ -238,11 +248,11 @@ function legendItems(forMap) {
   // 地圖上的圖例：開著自動上色就列整套分類，再加上畫線用到、但不在這套裡的類別
   const items = [], seen = new Set();
   if (S.preset && S.scheme !== 'cu') {
-    SCHEMES[S.scheme].cats.forEach((c, i) => { if (!c.hidden) { items.push({label: c.label, color: c.color, w: c.faint ? 2 : 5}); seen.add(S.scheme + ':' + i); } });
+    SCHEMES[S.scheme].cats.forEach((c, i) => { if (!c.hidden) { items.push({label: c.label, color: c.color, w: c.faint ? 2 : 5, casing: c.casing}); seen.add(S.scheme + ':' + i); } });
     items.push({label: '虛線：推定、待現場確認', color: '#5f6864', w: 3, dash: true});
     if (S.scheme === 'pl') items.push({label: '都市計畫區界（近似）', color: '#1f2523', w: 2, dash: true});
   }
-  for (const l of S.lines) { if (seen.has(l.cat)) continue; seen.add(l.cat); const c = catOf(l.cat); if (c) items.push({label: c.label, color: c.color, w: 6}); }
+  for (const l of S.lines) { if (seen.has(l.cat)) continue; seen.add(l.cat); const c = catOf(l.cat); if (c) items.push({label: c.label, color: c.color, w: 6, casing: c.casing}); }
   return items;
 }
 function legendHeading() {
@@ -250,7 +260,8 @@ function legendHeading() {
   return '圖例';
 }
 
-function sw(color, w = 5, dash) {
+function sw(color, w = 5, dash, casing) {
+  if (casing) return `<svg width="34" height="14" aria-hidden="true"><line x1="3" y1="7" x2="31" y2="7" stroke="${color}" stroke-width="11" stroke-linecap="round"/><line x1="3" y1="7" x2="31" y2="7" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>`;
   return `<svg width="34" height="12" aria-hidden="true"><line x1="2" y1="6" x2="32" y2="6" stroke="${color}" stroke-width="${Math.min(w, 7)}" ${dash ? 'stroke-dasharray="5 3"' : ''} stroke-linecap="round"/></svg>`;
 }
 function countLines(key) { return S.lines.filter(l => l.cat === key && l.start).length; }
@@ -262,7 +273,7 @@ function renderLegend() {
     SCHEMES[S.scheme].cats.forEach((c, i) => { if (c.hidden) return;
       const key = S.scheme + ':' + i, n = countLines(key);
       const b = document.createElement('button'); b.type = 'button'; b.className = 'cat' + (S.pen[S.scheme] === key ? ' on' : '');
-      b.innerHTML = `${sw(c.color, c.faint ? 3 : 6)}<span class="nm">${c.label}<span class="ds">${c.ds}</span></span><span class="n">${n ? n + ' 條' : ''}</span>`;
+      b.innerHTML = `${sw(c.color, c.faint ? 3 : 6, false, c.casing)}<span class="nm">${c.label}<span class="ds">${c.ds}</span></span><span class="n">${n ? n + ' 條' : ''}</span>`;
       b.onclick = () => { S.pen[S.scheme] = key; S.open = false; S.tool = 'draw'; save(); refresh(); };
       box.appendChild(b); });
     return;
@@ -304,7 +315,7 @@ function renderOverlay() {
   const t = $('mapTitle'); t.textContent = S.title; t.hidden = !S.title.trim();
   const items = legendItems(), lg = $('mapLegend');
   lg.hidden = !items.length;
-  lg.innerHTML = `<b>${legendHeading()}</b>` + items.map(it => `<div>${sw(it.color, it.w, it.dash)}<span>${esc(it.label)}</span></div>`).join('');
+  lg.innerHTML = `<b>${legendHeading()}</b>` + items.map(it => `<div>${sw(it.color, it.w, it.dash, it.casing)}<span>${esc(it.label)}</span></div>`).join('');
 }
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
 
@@ -382,8 +393,10 @@ function drawBox(ctx, n, rect) {
   ctx.fillStyle = '#5f6864'; ctx.font = '600 12px ' + ff; ctx.fillText(head.textContent, hr.left - rect.left, hr.top - rect.top + hr.height / 2);
   const items = legendItems();
   n.querySelectorAll('div').forEach((row, i) => { const it = items[i], rr = row.getBoundingClientRect(), ry = rr.top - rect.top + rr.height / 2, rx = rr.left - rect.left;
-    ctx.save(); ctx.strokeStyle = it.color; ctx.lineWidth = Math.min(it.w, 7); ctx.lineCap = 'round'; if (it.dash) ctx.setLineDash([5, 3]);
-    ctx.beginPath(); ctx.moveTo(rx + 2, ry); ctx.lineTo(rx + 32, ry); ctx.stroke(); ctx.restore();
+    ctx.save(); ctx.strokeStyle = it.color; ctx.lineWidth = it.casing ? 11 : Math.min(it.w, 7); ctx.lineCap = 'round'; if (it.dash) ctx.setLineDash([5, 3]);
+    ctx.beginPath(); ctx.moveTo(rx + 3, ry); ctx.lineTo(rx + 31, ry); ctx.stroke();
+    if (it.casing) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(rx + 3, ry); ctx.lineTo(rx + 31, ry); ctx.stroke(); }
+    ctx.restore();
     ctx.fillStyle = '#1f2523'; ctx.font = '13px ' + ff; ctx.fillText(it.label, rx + 42, ry); });
 }
 

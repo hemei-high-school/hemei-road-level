@@ -25,7 +25,8 @@ bnd = json.load(open(os.path.join(D, 'plan_boundary.json')))
 
 # ---------- 類別 ----------
 HW = ['國道', '省道', '縣道', '鄉道', '非公路']
-PL = ['聯外道路', '主要道路', '次要及出入道路', '綠園道（計畫書未載明層級）', '計畫道路表未列', '計畫區外']
+PL = ['聯外道路', '主要道路', '次要及出入道路', '層級未載明', '計畫道路表未列', '計畫區外']
+# 綠園道是「用地」不是層級：道周路既是綠園道1、也是聯外道路。另以旗標 G 標記，畫面上畫成綠色外框。
 HWI = {k: i for i, k in enumerate(HW)}
 PLI = {k: i for i, k in enumerate(PL)}
 
@@ -231,7 +232,7 @@ def plrole(u):
     r = u.get('role') or ''
     for k in ('聯外道路', '主要道路', '次要及出入道路'):
         if k in r: return k
-    return '綠園道（計畫書未載明層級）'
+    return '層級未載明'
 
 PL_WHOLE = {}
 multi = {}
@@ -289,7 +290,8 @@ for wi, w in enumerate(ways):
     cur = None
     for k in range(len(w['ids']) - 1):
         h = edge_hw[(wi, k)]; p = edge_pl[(wi, k)]
-        key = (HWI[h[0]], S(h[1]), CONF.get(h[2], 2), PLI[p[0]], S(p[1]), CONF.get(p[2], 2))
+        G = 1 if p[1] and '綠園道' in p[1] else 0
+        key = (HWI[h[0]], S(h[1]), CONF.get(h[2], 2), PLI[p[0]], S(p[1]), CONF.get(p[2], 2), G)
         if cur and cur[0] == key: cur[1].append(w['ids'][k + 1])
         else:
             cur = (key, [w['ids'][k], w['ids'][k + 1]]); pieces.append((S(w['name']), cur))
@@ -298,7 +300,7 @@ rank = {'motorway': 0, 'trunk': 0, 'trunk_link': 0, 'primary': 1, 'primary_link'
 out = {
     'hw': HW, 'pl': PL,
     'n': [x for p in NL for x in (round(p[0] - 24, 6), round(p[1] - 120, 6))],
-    # 每段：[路名, 公路類別, 公路編號, 公路信心, 都計類別, 計畫編號, 都計信心, ...節點]
+    # 每段：[路名, 公路類別, 公路編號, 公路信心, 都計類別, 計畫編號, 都計信心, 綠園道旗標, ...節點]
     'p': [[nm, *key, *ids] for nm, (key, ids) in pieces],
     's': names_list,
     'boundary': [[round(a - 24, 6), round(b - 120, 6)] for a, b in poly],
@@ -325,4 +327,8 @@ print('都市計畫（公里）', {k: round(v / 1000, 1) for k, v in cnt_p.items
 osm_names = {w['name'] for w in ways} | {w['base'] for w in ways}
 miss = [r['name'] for r in rid['roads'] if r['name'] in PL_WHOLE and r['name'] not in osm_names]
 print('道路表有、OSM 沒有這個路名（地圖上無法上色）：', '、'.join(miss))
+gw = defaultdict(float)
+for (wi, k), v in edge_pl.items():
+    if v[1] and '綠園道' in v[1]: gw[v[1]] += dist(ways[wi]['ids'][k], ways[wi]['ids'][k + 1])
+print('綠園道（公尺）', {k: round(v) for k, v in gw.items()})
 print('pieces', len(pieces), 'bytes', len(s))
