@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>和美道路層級畫圖板</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <h1>和美道路層級畫圖板<small>沿道路畫線・依層級上色・截圖放進報告</small></h1>
+    <div class="seg" role="group" aria-label="工具">
+      <button type="button" id="toolDraw" aria-pressed="true">畫線</button>
+      <button type="button" id="toolInfo" aria-pressed="false">查路</button>
+    </div>
+    <div class="seg" role="group" aria-label="畫線方式">
+      <button type="button" id="modeRoad" aria-pressed="true">沿道路</button>
+      <button type="button" id="modeLine" aria-pressed="false">直線</button>
+    </div>
+    <button class="btn" id="endBtn" type="button">結束這條線</button>
+    <button class="btn" id="undoBtn" type="button">復原一步</button>
+    <button class="btn" id="clearBtn" type="button">全部清除</button>
+    <button class="btn primary" id="pngBtn" type="button">下載圖片</button>
+  </header>
+  <div class="main">
+    <div class="mapwrap">
+      <div id="map"></div>
+      <div class="maptitle" id="mapTitle" hidden></div>
+      <div class="maplegend" id="mapLegend" hidden></div>
+      <div class="toast" id="toast"></div>
+    </div>
+    <aside class="panel">
+      <section>
+        <label class="lbl" for="titleIn">地圖標題（會印在圖上）</label>
+        <input id="titleIn" class="txt" type="text" maxlength="40" placeholder="例如：第 3 組　西園路通學路線">
+      </section>
+
+      <section>
+        <div class="lbl">線條代表什麼？</div>
+        <div class="seg wide" role="group" aria-label="分類方式">
+          <button type="button" data-scheme="hw" aria-pressed="false">公路法</button>
+          <button type="button" data-scheme="pl" aria-pressed="false">都市計畫</button>
+          <button type="button" data-scheme="cu" aria-pressed="false">自訂</button>
+        </div>
+        <label class="check" id="presetWrap"><input type="checkbox" id="showPreset"> 整區自動上色（老師整理好的分類）</label>
+        <p class="hint" id="schemeHint"></p>
+      </section>
+
+      <section>
+        <div class="lbl">選一種筆，再到地圖上點</div>
+        <div class="legend" id="legend"></div>
+        <button class="btn small" id="addCat" type="button" hidden>＋ 新增一類</button>
+      </section>
+
+      <section class="foot">
+        <ol class="help">
+          <li>選好筆，在地圖上依序點，線會沿著道路接起來。</li>
+          <li>換一條路、或換筆，按「結束這條線」再點新的起點。</li>
+          <li>「查路」可以點一條路，看它的公路身分與計畫道路編號。</li>
+          <li>作品只存在這台電腦的瀏覽器裡，做完請按「下載圖片」。</li>
+        </ol>
+        <p class="src" id="src"></p>
+      </section>
+    </aside>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script src="data/roads.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

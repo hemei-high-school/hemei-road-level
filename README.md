@@ -1,0 +1,46 @@
+# 和美道路層級畫圖板
+
+社會探究與實作（走跳卡里善）課堂工具。各組在和美都市計畫區的地圖上沿道路畫線，線條代表什麼可以選三種：
+
+1. **公路法**：國道／省道／縣道／鄉道／非公路
+2. **都市計畫**：聯外道路／主要道路／次要及出入道路／綠園道／道路表未列（依和美主要計畫第四次通盤檢討道路編號表）
+3. **自訂**：自己命名、自選顏色（例如研究範圍、訪談路線）
+
+選前兩種時，可以開「整區自動上色」，整張地圖依老師整理好的分類上色並附圖例，學生直接截圖或按「下載圖片」。「查路」工具可點一條路看它的公路身分與計畫編號。
+
+- 網址：<https://hemei-high-school.github.io/hemei-road-level/>
+- 純靜態網頁，沒有後端。作品存在各自瀏覽器的 localStorage，換電腦不會跟著走；交作業用「下載圖片」。
+
+## 檔案
+
+| 檔案 | 內容 |
+|---|---|
+| `index.html`、`assets/` | 前端（Leaflet、國土測繪中心 EMAP 底圖、沿道路找路沿用「和美路線里程尺」的做法） |
+| `data/roads.js` | `tools/build.py` 產生，不要手改 |
+| `tools/build.py` | OSM 路網＋分類 → `data/roads.js`；多段路的切點寫在 `HW_SPLITS`、`PL_SPLITS` |
+| `tools/extract_boundary.py` | 由國土測繪中心 WMTS `nURBAN1`（非都市土地使用分區圖）圖磚的透明區反推都市計畫區界 |
+| `tools/data/` | 原始資料：OSM（與里程尺同一份，2026-11-13）、`highway.json`／`road_id.json`（複製自 folldark/hemei-road-id `0b649d6`）、nURBAN1 圖磚 |
+
+## 分類怎麼來的
+
+- **公路法**：以 hemei-road-id 的 `highway.json` 為準（交通部 113-01-24 公告＋公路局 SHP 套疊 OSM 路名）。研究沒列、OSM 有 `ref` 的路依 ref 判斷；兩者都沒有的推論為非公路。
+- **都市計畫**：hemei-road-id 的道路編號表對應。計畫區界外的路不標。
+- **多段路**：用「與哪條路相交」切開，雙向分隔的路另一側用 30 公尺平行緩衝補上。切段結果在 `python3 tools/build.py` 的輸出裡逐段列出長度，可人工核對。
+- **地圖上的虛線**＝推定（`likely`）或依 OSM 標註。
+
+### 已知限制
+
+- 彰美路在計畫書分屬綠園道1、6-16M、7-14M，沒有寫範圍。這裡推定兩個道周路口之間的舊市區段是 6／7 號（主要道路），其餘是綠園道1（聯外），地圖上以虛線表示。
+- 鹿和路六段市區段（中正路口—道周路口）在道路編號表找不到，標為「道路表未列」。
+- OSM 沒有路名、地圖上無法上色的計畫道路：綠園道5～8、平林路、和建路、義民路、89-8M。
+- 都市計畫區界是由圖磚反推的近似線（約 3.59 km²），不是樁位。
+
+## 更新
+
+```sh
+python3 tools/build.py          # 改分類或切點後重建 data/roads.js
+# 重做區界（需要 Pillow）：
+python3 -m venv .venv && .venv/bin/pip install pillow && .venv/bin/python tools/extract_boundary.py
+```
+
+hemei-road-id 的研究資料更新時，把 `data/research/highway.json` 與 `data/roads.json` 複製到 `tools/data/` 再重建。

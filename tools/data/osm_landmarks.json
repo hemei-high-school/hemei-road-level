@@ -1,0 +1,505 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-13T06:27:03Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2536764334,
+  "lat": 24.1015975,
+  "lon": 120.5039071,
+  "tags": {
+    "addr:city": "彰化縣",
+    "addr:country": "TW",
+    "addr:district": "和美鎮",
+    "addr:full": "彰化縣和美鎮大霞里彰和路三段420號",
+    "addr:housenumber": "420",
+    "addr:province": "台灣省",
+    "addr:street": "彰和路三段",
+    "amenity": "police",
+    "name": "大霞派出所",
+    "phone": "+886 4 755 5564"
+  }
+},
+{
+  "type": "node",
+  "id": 2536764057,
+  "lat": 24.1031999,
+  "lon": 120.5164719,
+  "tags": {
+    "addr:city": "彰化縣",
+    "addr:country": "TW",
+    "addr:district": "和美鎮",
+    "addr:full": "彰化縣和美鎮彰美路三段418號",
+    "addr:housenumber": "418",
+    "addr:province": "台灣省",
+    "addr:street": "彰美路三段",
+    "amenity": "police",
+    "name": "嘉犁派出所",
+    "phone": "+886 4 755 5574"
+  }
+},
+{
+  "type": "node",
+  "id": 2074497148,
+  "lat": 24.1109621,
+  "lon": 120.4998705,
+  "tags": {
+    "addr:city": "彰化縣",
+    "addr:country": "TW",
+    "addr:district": "和美鎮",
+    "addr:full": "彰化縣和美鎮彰美路五段328號",
+    "addr:housenumber": "328",
+    "addr:province": "台灣省",
+    "addr:street": "彰美路五段",
+    "amenity": "police",
+    "name": "和美派出所",
+    "phone": "+886 4 755 4005"
+  }
+},
+{
+  "type": "node",
+  "id": 2090847087,
+  "lat": 24.1157082,
+  "lon": 120.4957453,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "順天醫院"
+  }
+},
+{
+  "type": "way",
+  "id": 352971837,
+  "center": {
+    "lat": 24.1212981,
+    "lon": 120.4787163
+  },
+  "tags": {
+    "addr:city": "彰化縣",
+    "addr:country": "TW",
+    "addr:district": "線西鄉",
+    "addr:full": "彰化縣線西鄉頂犁路158-1號",
+    "addr:housenumber": "158-1",
+    "addr:province": "台灣省",
+    "addr:street": "頂犁路",
+    "amenity": "school",
+    "education": "school",
+    "emergency": "assembly_point",
+    "emergency:amenity": "social_facility",
+    "emergency:shelter_type": "水災,震災,土石流,海嘯",
+    "emergency:social_facility": "shelter",
+    "emergency:social_facility:association_villages": "下犁村、頂犁村、德興村",
+    "emergency:social_facility:for": "displaced_people",
+    "emergency:social_facility:id": "779",
+    "emergency:social_facility:source": "內政部消防署",
+    "evacuation_center": "yes",
+    "grades": "1-6",
+    "name": "曉陽國小",
+    "name:zh": "曉陽國小",
+    "wikidata": "Q75922719"
+  }
+},
+{
+  "type": "way",
+  "id": 352971838,
+  "center": {
+    "lat": 24.1036001,
+    "lon": 120.4953132
+  },
+  "tags": {
+    "addr:city": "彰化縣",
+    "addr:country": "TW",
+    "addr:district": "和美鎮",
+    "addr:full": "彰化縣和美鎮山犁里15鄰仁愛路279號",
+    "addr:hamlet": "山犁里",
+    "addr:housenumber": "279",
+    "addr:neighbourhood": "15",
+    "addr:province": "台灣省",
+    "addr:street": "仁愛路",
+    "amenity": "school",
+    "education": "school",
+    "emergency": "assembly_point",
+    "emergency:amenity": "social_facility",
+    "emergency:shelter_type": "水災,震災,海嘯",
+    "emergency:social_facility": "shelter",
+    "emergency:social_facility:association_villages": "山犁 鐵山 源埤里",
+    "emergency:social_facility:for": "displaced_people",
+    "emergency:social_facility:id": "6907",
+    "emergency:social_facility:source": "內政部消防署",
+    "evacuation_center": "yes",
+    "grades": "1-6",
+    "name": "和仁國小",
+    "name:zh": "和仁國小",
+    "wikidata": "Q75923366"
+  }
+},
+{
+  "type": "way",
+  "id": 263219725,
+  "center": {
+    "lat": 24.1049171,
+    "lon": 120.4910771
+  },
+  "tags": {
+    "addr:city": "彰化縣",
+    "addr:country": "TW",
+    "addr:district": "和美鎮",
+    "addr:full": "50846彰化縣和美鎮鹿和路六段115號",
+    "addr:housenumber": "115",
+    "addr:postcode": "50846",
+    "addr:province": "台灣省",
+    "addr:street": "鹿和路六段",
+    "amenity": "school",
+    "education": "school",
+    "name": "國立和美實驗學校",
+    "phone": "+88647552009",
+    "toilets:wheelchair": "yes",
+    "website": "https://www.nhes.edu.tw/",
+    "wheelchair": "yes",
+    "wikidata": "Q15915294",
+    "wikipedia": "zh:國立和美實驗學校"
+  }
+},
+{
+  "type": "way",
+  "id": 717474997,
+  "center": {
+    "lat": 24.1069764,
+    "lon": 120.4960418
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "仁和廣場"
+  }
+},
+{
+  "type": "way",
+  "id": 717474998,
+  "center": {
+    "lat": 24.1053896,
+    "lon": 120.4950286
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "公兒七公園"
+  }
+},
+{
+  "type": "way",
+  "id": 717474999,
+  "center": {
+    "lat": 24.1029240,
+    "lon": 120.4963377
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "公兒九公園"
+  }
+},
+{
+  "type": "way",
+  "id": 557525787,
+  "center": {
+    "lat": 24.1061815,
+    "lon": 120.5037241
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "和美獅"
+  }
+},
+{
+  "type": "way",
+  "id": 354076206,
+  "center": {
+    "lat": 24.0971457,
+    "lon": 120.5121473
+  },
+  "tags": {
+    "addr:city": "彰化縣",
+    "addr:country": "TW",
+    "addr:district": "和美鎮",
+    "addr:full": "彰化縣和美鎮嘉犁里13鄰彰和路三段50號",
+    "addr:hamlet": "嘉犁里",
+    "addr:housenumber": "50",
+    "addr:neighbourhood": "13",
+    "addr:province": "台灣省",
+    "addr:street": "彰和路三段",
+    "amenity": "school",
+    "education": "school",
+    "grades": "1-6",
+    "name": "大嘉國小",
+    "wikidata": "Q75922702"
+  }
+},
+{
+  "type": "way",
+  "id": 199025491,
+  "center": {
+    "lat": 24.1123565,
+    "lon": 120.4928922
+  },
+  "tags": {
+    "addr:city": "彰化縣",
+    "addr:country": "TW",
+    "addr:district": "和美鎮",
+    "addr:full": "彰化縣和美鎮和西里西園路31號",
+    "addr:housenumber": "31",
+    "addr:province": "台灣省",
+    "addr:street": "西園路",
+    "amenity": "school",
+    "education": "school",
+    "emergency": "assembly_point",
+    "emergency:amenity": "social_facility",
+    "emergency:shelter_type": "水災,震災,海嘯",
+    "emergency:social_facility": "shelter",
+    "emergency:social_facility:association_villages": "和西 四張 面前等里",
+    "emergency:social_facility:for": "displaced_people",
+    "emergency:social_facility:id": "784",
+    "emergency:social_facility:source": "內政部消防署",
+    "evacuation_center": "yes",
+    "grades": "10-12",
+    "name": "和美高中",
+    "name:zh": "和美高中",
+    "official_name": "彰化縣立和美高級中學",
+    "wikidata": "Q17025177",
+    "wikipedia": "zh:彰化縣立和美高級中學"
+  }
+},
+{
+  "type": "way",
+  "id": 406999295,
+  "center": {
+    "lat": 24.1085722,
+    "lon": 120.4940898
+  },
+  "tags": {
+    "addr:city": "彰化縣",
+    "addr:country": "TW",
+    "addr:district": "和美鎮",
+    "addr:full": "彰化縣和美鎮鹿和路六段337號",
+    "addr:housenumber": "337",
+    "addr:province": "台灣省",
+    "addr:street": "鹿和路六段",
+    "amenity": "townhall",
+    "building": "office",
+    "emergency": "assembly_point",
+    "emergency:amenity": "social_facility",
+    "emergency:shelter_type": "水災,震災,海嘯",
+    "emergency:social_facility": "shelter",
+    "emergency:social_facility:association_villages": "仁愛 大霞 雅溝等里",
+    "emergency:social_facility:for": "displaced_people",
+    "emergency:social_facility:id": "782",
+    "emergency:social_facility:source": "內政部消防署",
+    "evacuation_center": "yes",
+    "name": "和美鎮公所",
+    "name:zh": "和美鎮公所",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 874820147,
+  "center": {
+    "lat": 24.1106893,
+    "lon": 120.4917984
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "道周醫院"
+  }
+},
+{
+  "type": "way",
+  "id": 359607915,
+  "center": {
+    "lat": 24.1117885,
+    "lon": 120.4950300
+  },
+  "tags": {
+    "addr:city": "彰化縣",
+    "addr:country": "TW",
+    "addr:district": "和美鎮",
+    "addr:full": "彰化縣和美鎮和西里18鄰和平街19號",
+    "addr:hamlet": "和西里",
+    "addr:housenumber": "19",
+    "addr:neighbourhood": "18",
+    "addr:province": "台灣省",
+    "addr:street": "和平街",
+    "amenity": "school",
+    "education": "school",
+    "emergency": "assembly_point",
+    "emergency:amenity": "social_facility",
+    "emergency:shelter_type": "水災,震災,海嘯",
+    "emergency:social_facility": "shelter",
+    "emergency:social_facility:association_villages": "和西 好修 月眉 和南里",
+    "emergency:social_facility:for": "displaced_people",
+    "emergency:social_facility:id": "6901",
+    "emergency:social_facility:source": "內政部消防署",
+    "evacuation_center": "yes",
+    "grades": "1-6",
+    "name": "和美國小",
+    "name:zh": "和美國小",
+    "wikidata": "Q75922695"
+  }
+},
+{
+  "type": "way",
+  "id": 360840921,
+  "center": {
+    "lat": 24.1129663,
+    "lon": 120.4970032
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "和中廣場"
+  }
+},
+{
+  "type": "way",
+  "id": 387052205,
+  "center": {
+    "lat": 24.1079633,
+    "lon": 120.4967045
+  },
+  "tags": {
+    "amenity": "library",
+    "building": "yes",
+    "name": "和美圖書館",
+    "name:zh": "和美鎮圖書館"
+  }
+},
+{
+  "type": "way",
+  "id": 557526009,
+  "center": {
+    "lat": 24.1109575,
+    "lon": 120.5005245
+  },
+  "tags": {
+    "description": "處於成長中的櫻花園",
+    "leisure": "park",
+    "name": "公兒十七公園"
+  }
+},
+{
+  "type": "way",
+  "id": 352971846,
+  "center": {
+    "lat": 24.1088024,
+    "lon": 120.5022633
+  },
+  "tags": {
+    "addr:city": "彰化縣",
+    "addr:country": "TW",
+    "addr:district": "和美鎮",
+    "addr:full": "彰化縣和美鎮彰美路五段210號",
+    "addr:housenumber": "210",
+    "addr:province": "台灣省",
+    "addr:street": "彰美路五段",
+    "amenity": "school",
+    "education": "school",
+    "emergency": "assembly_point",
+    "emergency:amenity": "social_facility",
+    "emergency:shelter_type": "水災,震災,海嘯",
+    "emergency:social_facility": "shelter",
+    "emergency:social_facility:association_villages": "和東 竹營 頭前 和北里",
+    "emergency:social_facility:for": "displaced_people",
+    "emergency:social_facility:id": "783",
+    "emergency:social_facility:source": "內政部消防署",
+    "evacuation_center": "yes",
+    "grades": "1-6",
+    "name": "和東國小",
+    "name:zh": "和東國小",
+    "wikidata": "Q75922698"
+  }
+},
+{
+  "type": "way",
+  "id": 983215908,
+  "center": {
+    "lat": 24.1119834,
+    "lon": 120.5043926
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "忠誠公園"
+  }
+},
+{
+  "type": "way",
+  "id": 545947585,
+  "center": {
+    "lat": 24.1151935,
+    "lon": 120.4994335
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "德美公園"
+  }
+},
+{
+  "type": "way",
+  "id": 717475021,
+  "center": {
+    "lat": 24.1157220,
+    "lon": 120.5027344
+  },
+  "tags": {
+    "alt_name": "彰化和美運動公園",
+    "leisure": "park",
+    "name": "和美運動公園"
+  }
+},
+{
+  "type": "way",
+  "id": 357444857,
+  "center": {
+    "lat": 24.1122143,
+    "lon": 120.5196110
+  },
+  "tags": {
+    "addr:city": "彰化縣",
+    "addr:country": "TW",
+    "addr:district": "和美鎮",
+    "addr:full": "彰化縣和美鎮美寮路一段390號",
+    "addr:housenumber": "390",
+    "addr:province": "台灣省",
+    "addr:street": "美寮路一段",
+    "amenity": "school",
+    "education": "school",
+    "emergency": "assembly_point",
+    "emergency:amenity": "social_facility",
+    "emergency:shelter_type": "水災,震災,海嘯",
+    "emergency:social_facility": "shelter",
+    "emergency:social_facility:association_villages": "柑井 還社 竹園 中圍",
+    "emergency:social_facility:for": "displaced_people",
+    "emergency:social_facility:id": "6906",
+    "emergency:social_facility:source": "內政部消防署",
+    "evacuation_center": "yes",
+    "grades": "7-9",
+    "name": "和群國中",
+    "wikidata": "Q75692830"
+  }
+},
+{
+  "type": "way",
+  "id": 668373193,
+  "center": {
+    "lat": 24.1271616,
+    "lon": 120.5104052
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "頭前公園"
+  }
+}
+
+  ]
+}
